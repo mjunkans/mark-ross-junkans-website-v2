@@ -10,6 +10,39 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "chatgpt-now-gets-70-million-questions-about-religion-every-week",
+    title: "ChatGPT Now Gets 70 Million Questions About Religion Every Week",
+    date: "2026-11-13",
+    category: "Faith & AI",
+    excerpt:
+      "Every week, ChatGPT receives more than 70 million requests that are primarily about religion.",
+    content: `Every week, ChatGPT receives more than 70 million requests that are primarily about religion.
+
+That number comes from OpenAI's own report on faith and ChatGPT, released in October. About 1.2 billion people use the app each week. Seventy million religion requests is not a niche.
+
+What are they asking?
+
+About 22 million of those weekly requests are people studying religious texts, and another 16 million concern beliefs, meaning, and spiritual guidance. For Christianity, which accounts for 34 percent of the religion requests (Islam is 45 percent), nearly half are about Bible passages. Another 13 percent concern worship, sermons, or church practice. Spikes line up with the calendar: Easter for Christians, Ramadan for Muslims, Passover for Jews.
+
+Mostly, people are asking what the Bible means. For a lot of people, ChatGPT has become the Bible study group they join, and nobody is leading it.
+
+The report also says something I did not expect. OpenAI wrote that AI "should not become an arbiter of religious truth or a replacement for spiritual guidance," and that those roles belong to individuals, religious leaders, and congregations. The company that built the tool is telling us not to lean on it that way.
+
+I use these tools every day, so I am not going to tell you to quit. Here is what I would do.
+
+**First, treat an AI answer about Scripture as a starting point.** It can summarize a passage, give you the historical setting, and point you to the cross-references. It can also state something with total confidence that no serious reader of the text would defend. It sounds the same either way. You have to check it against the text.
+
+**Second, let the text speak without an explanation.** Learning to read a passage in its context matters, and a tool can help with that. But some of the most powerful moments with Scripture come when you read a verse and sit with it, with nothing to explain it away. The Holy Spirit does some of his best work in our wondering. If every confusing verse goes straight into a chat window, you can lose the time when God was going to meet you in it.
+
+**Third, take the real question to a real person.** The questions that matter most do not have a tidy answer: why did this happen to me, what do I do with this guilt, is God there. A chat window will give you paragraphs. It does not know you the way a friend of ten years does, and it cannot sit in a room with you. Bring those to a pastor, a small group, or a friend who has known you for years.
+
+**Fourth, if you lead a church, say something.** Nearly half of the Christianity requests are about Bible passages, and people are asking them somewhere you are not. A pastor can do one simple thing this month: ask the congregation, from the pulpit, whether they have asked an AI a question about their faith, and then talk about it. Silence leaves people to figure out the rules alone.
+
+People ask machines about God because the machine is there. It answers instantly and never judges. The church can't match the speed, but it can be present, and a chatbot can't.
+
+Seventy million requests a week. Who is going to answer them in person?`,
+  },
+  {
     slug: "what-are-humans-for-when-genius-is-free",
     title: "What Are Humans For When Genius Is Free?",
     date: "2026-10-30",
