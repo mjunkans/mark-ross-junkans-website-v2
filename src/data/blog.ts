@@ -47,7 +47,6 @@ Seventy million requests a week. Who is going to answer them in person?`,
     title: "What Are Humans For When Genius Is Free?",
     date: "2026-10-30",
     category: "Faith & AI",
-    image: "/images/blog/what-are-humans-for-when-genius-is-free.png",
     excerpt:
       "When intelligence is cheap, human worth was never about cognitive output. Responsibility, presence, wonder, and vocation remain, and the real danger is our own comfort.",
     content: `Picture a father and his young son building a birdhouse on a Saturday. The boy holds the hammer wrong. He bends two nails. The walls of the birdhouse don't line up. The father could finish it faster alone, and a factory production line could finish it even faster still, and nobody in the yard cares, because speed was never what they were there for.
@@ -117,7 +116,6 @@ I explore these ideas further in my book, *The Return of Mystery: Faith in an Ag
     title: "The Questions That Should Not Stay Private",
     date: "2026-09-01",
     category: "Faith & AI",
-    image: "/images/blog/the-questions-that-should-not-stay-private.png",
     excerpt:
       "Private spiritual questions can begin with a tool, but confession, safety, repentance, and discernment have to move into embodied Christian community.",
     content: `I keep thinking about the questions people ask when no one else is in the room.
@@ -297,7 +295,6 @@ The future of Christian faithfulness in an AI age may depend less on whether mac
     title: "When AI Becomes a Spiritual Voice",
     date: "2026-08-25",
     category: "Faith & AI",
-    image: "/images/blog/when-ai-becomes-a-spiritual-voice.png",
     excerpt:
       "As more Christians turn to AI for spiritual guidance, the Church needs to distinguish useful tools from embodied spiritual authority.",
     content: `I have been watching a quiet shift happen in the Church, and I do not think we have named it clearly enough yet.
@@ -463,7 +460,6 @@ Sources:
     title: "The Faith Is Learned in Bodies",
     date: "2026-08-18",
     category: "Faith & AI",
-    image: "/images/blog/the-faith-is-learned-in-bodies.png",
     excerpt:
       "Christian formation is learned through shared embodied life, not merely through private access to instant religious answers, even when those answers sound useful or wise.",
     content: `I keep thinking about how much of the Christian life I learned before I understood it.
@@ -621,7 +617,6 @@ Together.`,
     title: "Before AI Becomes Your Spiritual Authority",
     date: "2026-08-11",
     category: "Faith & AI",
-    image: "/images/blog/before-ai-becomes-your-spiritual-authority.png",
     excerpt:
       "AI can help Christians organize questions and language, but it must not become the private spiritual authority that replaces Scripture, prayer, confession, and the embodied Church.",
     content: `The strange thing about spiritual authority is that we rarely hand it over all at once.
@@ -807,7 +802,6 @@ Sources:
     title: "Before Christians Ask AI for Spiritual Guidance",
     date: "2026-08-04",
     category: "Faith & AI",
-    image: "/images/blog/before-christians-ask-ai-for-spiritual-guidance.png",
     excerpt:
       "AI may offer useful religious language, but Christians should not confuse private chatbot answers with embodied spiritual guidance, accountable counsel, or the life of the Church.",
     content: `I understand why people ask AI spiritual questions.
@@ -988,7 +982,6 @@ Sources:
     title: "When Human Authorship Has to Be Certified",
     date: "2026-07-28",
     category: "Faith & AI",
-    image: "/images/blog/when-human-authorship-has-to-be-certified.png",
     excerpt:
       "When human authorship has to be certified, the deeper issue is not efficiency. It is trust, especially when spiritual language can be manufactured without embodied responsibility.",
     content: `I never thought we would reach a point where a public religious leader might need a certificate proving he wrote his own words.
@@ -1183,7 +1176,6 @@ Sources:
     title: "The Church Needs a Rule of Life for AI",
     date: "2026-07-21",
     category: "Faith & AI",
-    image: "/images/blog/the-church-needs-a-rule-of-life-for-ai.png",
     excerpt:
       "Churches do not need panic or a forty-page policy, but they do need a simple rule of life for AI that protects presence, judgment, honesty, privacy, and faith.",
     content: `Most churches are going to use AI before they know what they believe about it.
@@ -1382,7 +1374,6 @@ Sources:
     title: "Vocation in the Age of Intelligent Machines",
     date: "2026-07-14",
     category: "Faith & AI",
-    image: "/images/blog/your-identity-is-not-your-job-vocation-ai.png",
     excerpt:
       "AI will disrupt work, but Christians need a deeper vocabulary than productivity: calling, presence, formation, duty, neighbor love, and the image of God.",
     content: `I have been thinking about a conversation most parents are going to have, if they have not had it already.
@@ -1505,7 +1496,6 @@ Sources:
     title: "When AI Edits the Conscience",
     date: "2026-07-07",
     category: "Faith & AI",
-    image: "/images/tech-minimal.jpg",
     excerpt:
       "AI can help us write and organize, but Christians should not let a tool quietly edit conscience, prayer, moral judgment, or the harder human work of wisdom.",
     content: `There is a small sentence in the recent AI news that ought to slow us down.
@@ -1612,7 +1602,6 @@ Sources:
     title: "The Comfort of Being Understood Too Quickly",
     date: "2026-06-29",
     category: "Faith & AI",
-    image: "/images/tech-minimal.jpg",
     excerpt:
       "AI can make us feel understood quickly, but Christians should be careful with any comfort that lets us avoid the slower mercy of being known truthfully by God and actual people.",
     content: `One of the stranger things about using AI often is how quickly you get used to being understood.
@@ -1790,7 +1779,6 @@ It is also more human than we deserve.`,
     title: "The Counsel We Are Handing Away",
     date: "2026-06-23",
     category: "Faith & AI",
-    image: "/images/tech-minimal.jpg",
     excerpt:
       "Christians should not let AI become the first reflex for spiritual counsel. The machine can assist, but it cannot replace Scripture, prayer, embodied wisdom, and the slower human work of formation.",
     content: `On May 20, Barna and Gloo released research that should get the church's attention. Nearly half of practicing Christians said they would trust AI with spiritual growth. A third said AI's spiritual guidance can be as trustworthy as a pastor's. At the same time, large majorities said they are worried AI could misinterpret Scripture, replace spiritual leaders, or even become a substitute for God.
@@ -1880,7 +1868,6 @@ Especially counsel about the soul.`,
     title: "The Human Work That Still Has To Be Done",
     date: "2026-06-08",
     category: "Faith & AI",
-    image: "/images/tech-minimal.jpg",
     excerpt:
       "AI can remove unnecessary drag from our work, but it cannot carry the obedience, patience, repentance, attention, and embodied presence that make us human.",
     content: `I was cleaning up a small mess in one of my work systems last week and caught myself feeling irritated that the machine had not simply handled it.
@@ -2103,7 +2090,6 @@ Some of the most important work in the world has always happened without applaus
     title: "The God Who Doesn't Explain Himself",
     date: "2026-05-18",
     category: "Faith & Mystery",
-    image: "/images/blog/the-god-who-doesnt-explain-himself.png",
     excerpt:
       "When we can answer almost any question instantly, what happens to faith? God's response to Job wasn't an explanation. It was presence.",
     content: `I have an answer for almost everything now. That is what the last two years have done to my daily life, and I have started paying attention to what it is doing to me.
@@ -2165,7 +2151,6 @@ The tradition has been pointing at this for a long time. We could afford to reme
     title: "What AI Can't Forget",
     date: "2026-05-12",
     category: "Faith & AI",
-    image: "/images/blog/what-ai-cant-forget.png",
     excerpt:
       "Persistent memory in AI systems raises a deeper question: in a world built for total recall, is forgiveness even possible? And what does it mean that the church has been silent about it.",
     content: `A few weeks ago I had a conversation with an AI assistant that I immediately regretted. Nothing dramatic — I was working through a business problem, frustrated, and I said some things in that chat window that I wouldn't say out loud to a person. The logic felt fine in the moment. It's just a machine. No one is listening.
@@ -2229,7 +2214,6 @@ We are shaping systems that will remember everything. Someone needs to keep aski
     title: "The Missing Word in the Room",
     date: "2026-05-05",
     category: "Faith & AI",
-    image: "/images/blog/the-missing-word-in-the-room.png",
     excerpt:
       "The EU AI Act protects human dignity without defining it. Governments will regulate what they cannot name. The church has been absent from the conversation.",
     content: `On April 1, the EU AI Act went fully into force. Somewhere in Brussels, a bureaucrat filed the last compliance document, and the largest regulatory framework for artificial intelligence in human history became law. Risk tiers. Transparency mandates. Prohibited uses. Fines up to 35 million euros or 7% of global revenue, whichever stings more.
@@ -2279,7 +2263,6 @@ The conversation is open. The chair is empty. I wonder who will sit down.`,
     title: "The Prayer the Machine Cannot Say",
     date: "2026-04-08",
     category: "Faith & AI",
-    image: "/images/blog/the-prayer-the-machine-cannot-say.png",
     excerpt:
       "AI can write a beautiful prayer. It just can't pray one.",
     content: `*Faith Through the Singularity — Week 3*
@@ -2369,7 +2352,6 @@ Say it anyway.
     title: "The Machine That Paints",
     date: "2026-04-01",
     category: "Faith & AI",
-    image: "/images/blog/the-machine-that-paints.png",
     excerpt:
       "AI can generate art, compose music, and write poetry. But creativity was never just about the output. It was about the creator. And that difference is theological.",
     content: `*Faith Through the Singularity — Week 2*
@@ -2463,7 +2445,6 @@ You will. And that, more than any technique or talent or output, is what makes y
     title: "From Doing to Being",
     date: "2026-03-25",
     category: "Faith & AI",
-    image: "/images/blog/from-doing-to-being.png",
     excerpt:
       "The vocation conversation addresses what happens when AI replaces your tasks. But there's a deeper question: who are you when the machine starts shaping your inner life?",
     content: `*Faith Through the Singularity — Week 1*
@@ -2563,7 +2544,6 @@ We're in the tank now. All of us. The question is whether we know who's driving.
     title: "When Calling Demands Building Something",
     date: "2026-03-17",
     category: "Business & Faith",
-    image: "/images/blog/when-calling-demands-building-something.png",
     excerpt:
       "Vocation tells you who you are. But at some point, it also tells you to build something. A business, a ministry, a project that didn't exist before you started. That's where calling gets expensive.",
     content: `For the last three weeks, I've been writing about vocation. About how your identity was never meant to rest on a job title. About how the Reformation gave us a theology of calling that goes deeper than career. About how to multiply that calling before the algorithm forces the question.
@@ -2629,7 +2609,6 @@ Next week: what happens when you try to build something in a place where everyon
     title: "Multiply Your Calling Before the Algorithm Does",
     date: "2026-03-10",
     category: "Faith & Culture",
-    image: "/images/blog/multiply-your-calling.png",
     excerpt:
       "AI is eliminating jobs faster than anyone predicted. But it can't eliminate a calling. The question is whether you'll wait for the disruption or build ahead of it.",
     content: `In the first post of this series, I argued that your identity was never meant to rest on a job title. In the second, I laid out a theological framework for vocation that goes deeper than career: the Reformation idea that God calls you through every station of life, not just the one that pays you.
@@ -2687,7 +2666,6 @@ The disruption is coming. Your calling doesn't have to wait for it.`,
     title: "Called Beyond Your Career: A Theology of Vocation for the AI Age",
     date: "2026-03-03",
     category: "Faith & Culture",
-    image: "/images/blog/your-identity-is-not-your-job-vocation-ai.png",
     excerpt:
       "AI will take jobs. It cannot take vocations. When machines do what you do for a living, the question that remains is the one that always mattered most: who are you?",
     content: `## The Question Nobody's Ready For
@@ -2791,7 +2769,6 @@ You are not your job. You never were. And the sooner you know that in your bones
     title: "You Are Not Your Job Title",
     date: "2025-02-24",
     category: "Faith & Culture",
-    image: "/images/blog/you-are-not-your-job-title.png",
     excerpt:
       "When your occupation disappears, your vocation doesn't, because who you are was never the same thing as what you do.",
     content: `## The Question That Follows You
@@ -2869,7 +2846,6 @@ It just has nothing to do with your job title.`,
     title: "When AI Preaches Better Than Your Pastor",
     date: "2025-01-15",
     category: "Faith & AI",
-    image: "/images/blog/when-ai-preaches-better-than-your-pastor.png",
     excerpt:
       "What happens when a machine delivers a more polished sermon than a human? Does delivery matter more than incarnation?",
     content: `I need to tell you about the moment that broke something in me.
@@ -2949,7 +2925,6 @@ AI can write a sermon. It can't be a pastor. And until we understand the differe
     title: "The Devotional Habit That Made the Difference",
     date: "2025-01-08",
     category: "Devotional Life",
-    image: "/images/blog/the-devotional-habit-that-changed-everything.png",
     excerpt:
       "One verse from the Old Testament, one from the Psalms, one from the Gospels. Same theme. Every day. Here's why it works.",
     content: `## Starting Small
@@ -3023,7 +2998,6 @@ Either way, try three verses tomorrow morning. Just three. See what you notice.`
     title: "Business as Mission: The Part Nobody Talks About",
     date: "2024-12-20",
     category: "Business & Faith",
-    image: "/images/blog/business-as-mission-more-than-a-slogan.png",
     excerpt:
       "Most of what passes for 'business as mission' is either charity wearing a business costume or a regular company with a Bible verse on the wall.",
     content: `## The Slogan Problem
@@ -3079,7 +3053,6 @@ The best version of it I've seen, and the version I keep trying to practice, doe
     title: "What Ultramarathons Taught Me About Faith",
     date: "2024-12-10",
     category: "Endurance & Faith",
-    image: "/images/blog/what-ultramarathons-taught-me-about-faith.jpg",
     excerpt:
       "Endurance, suffering, the finish line. How running 50 miles parallels following Jesus.",
     content: `At mile 50 of a 100km race, I sat down on the side of the trail and couldn't get back up.
