@@ -56,7 +56,7 @@ export default function BulkOrderForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="name" className="block text-sm font-medium text-ink/80 mb-2">
             Name
           </label>
           <input
@@ -64,11 +64,11 @@ export default function BulkOrderForm() {
             id="name"
             name="name"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="email" className="block text-sm font-medium text-ink/80 mb-2">
             Email
           </label>
           <input
@@ -76,13 +76,13 @@ export default function BulkOrderForm() {
             id="email"
             name="email"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
       </div>
 
       <div>
-        <label htmlFor="organization" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="organization" className="block text-sm font-medium text-ink/80 mb-2">
           Church / Organization Name
         </label>
         <input
@@ -90,20 +90,20 @@ export default function BulkOrderForm() {
           id="organization"
           name="organization"
           required
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
         />
       </div>
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="quantity" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="quantity" className="block text-sm font-medium text-ink/80 mb-2">
             Estimated Quantity
           </label>
           <select
             id="quantity"
             name="quantity"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
           >
             <option value="">Select quantity...</option>
             <option value="10-24">10-24 copies</option>
@@ -114,14 +114,14 @@ export default function BulkOrderForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="timeline" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="timeline" className="block text-sm font-medium text-ink/80 mb-2">
             Timeline
           </label>
           <select
             id="timeline"
             name="timeline"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
           >
             <option value="">Select timeline...</option>
             <option value="asap">As soon as possible</option>
@@ -134,7 +134,7 @@ export default function BulkOrderForm() {
       </div>
 
       <div>
-        <label htmlFor="usage" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="usage" className="block text-sm font-medium text-ink/80 mb-2">
           How will you use the books?
         </label>
         <textarea
@@ -142,20 +142,20 @@ export default function BulkOrderForm() {
           name="usage"
           rows={4}
           placeholder="Tell us about your small group, sermon series, or other plans for using the book..."
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors resize-vertical"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors resize-vertical"
         />
       </div>
 
       <button
         type="submit"
         disabled={status === "loading"}
-        className="w-full px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
+        className="w-full px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
       >
         {status === "loading" ? "Submitting..." : "Submit Request"}
       </button>
 
       {status !== "idle" && status !== "loading" && (
-        <p className={`text-sm text-center ${status === "success" ? "text-green-400" : "text-red-400"}`}>
+        <p className={`text-sm text-center ${status === "success" ? "text-green-800" : "text-red-700"}`}>
           {message}
         </p>
       )}

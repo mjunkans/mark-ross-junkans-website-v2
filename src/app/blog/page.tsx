@@ -56,13 +56,13 @@ export default function BlogPage() {
   return (
     <>
       {/* Hero - tighter, more editorial */}
-      <section className="py-14 md:py-20 bg-dark-deeper text-center">
+      <section className="py-14 md:py-20 bg-paper-deep text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
               Writing
             </p>
-            <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium">
+            <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium">
               Long-Form Thinking
             </h1>
           </ScrollFade>
@@ -73,14 +73,14 @@ export default function BlogPage() {
 
       {/* Featured Post */}
       {featured && (
-        <section className="py-12 md:py-16 bg-dark">
+        <section className="py-12 md:py-16 bg-paper">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <ScrollFade>
               <Link
                 href={`/blog/${featured.slug}`}
                 className="block group"
               >
-                <article className="relative border border-dark-border hover:border-gold/40 transition-all duration-300 overflow-hidden">
+                <article className="relative border border-line hover:border-bronze/40 transition-all duration-300 overflow-hidden">
                   <div className="flex flex-col md:flex-row">
                     {featured.image && (
                       <div className="relative w-full md:w-[320px] h-[200px] md:h-auto flex-shrink-0">
@@ -95,23 +95,23 @@ export default function BlogPage() {
                     )}
                     <div className="p-8 md:p-10 flex-1">
                       <div className="flex items-center gap-4 mb-5">
-                        <span className="px-3 py-1 bg-gold/10 text-gold text-xs font-semibold tracking-[0.1em] uppercase border border-gold/20">
+                        <span className="px-3 py-1 bg-bronze/10 text-bronze text-xs font-semibold tracking-[0.1em] uppercase border border-bronze/20">
                           {featured.category}
                         </span>
-                        <span className="text-warm-gray text-xs">
+                        <span className="text-ink-muted text-xs">
                           {formatDate(featured.date)}
                         </span>
-                        <span className="text-warm-gray/50 text-xs">
+                        <span className="text-ink-muted text-xs">
                           {estimateReadTime(featured.content)}
                         </span>
                       </div>
-                      <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4 group-hover:text-gold transition-colors leading-tight">
+                      <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4 group-hover:text-bronze transition-colors leading-tight">
                         {featured.title}
                       </h2>
-                      <p className="text-cream/60 leading-relaxed mb-6">
+                      <p className="text-ink-muted leading-relaxed mb-6">
                         {featured.excerpt}
                       </p>
-                      <span className="inline-flex items-center gap-2 text-gold text-xs font-semibold tracking-[0.1em] uppercase group-hover:gap-3 transition-all">
+                      <span className="inline-flex items-center gap-2 text-bronze text-xs font-semibold tracking-[0.1em] uppercase group-hover:gap-3 transition-all">
                         Read the Full Essay
                         <span className="transition-transform group-hover:translate-x-1">→</span>
                       </span>
@@ -126,7 +126,7 @@ export default function BlogPage() {
 
       {/* Remaining Posts - 2-column grid */}
       {rest.length > 0 && (
-        <section className="py-12 md:py-16 bg-dark-deeper">
+        <section className="py-12 md:py-16 bg-paper-deep">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <div className="grid md:grid-cols-2 gap-6">
               {rest.map((post, i) => (
@@ -135,7 +135,7 @@ export default function BlogPage() {
                     href={`/blog/${post.slug}`}
                     className="block group h-full"
                   >
-                    <article className={`h-full border border-dark-border border-l-2 ${getCategoryBorderColor(post.category)} hover:border-gold/30 hover:border-l-gold transition-all duration-300 group-hover:-translate-y-1 overflow-hidden`}>
+                    <article className={`h-full border border-line border-l-2 ${getCategoryBorderColor(post.category)} hover:border-bronze/30 hover:border-l-bronze transition-all duration-300 group-hover:-translate-y-1 overflow-hidden`}>
                       {post.image && (
                         <div className="relative w-full h-[160px]">
                           <Image
@@ -149,25 +149,25 @@ export default function BlogPage() {
                       )}
                       <div className={`p-6 md:p-8 ${!post.image ? '' : ''}`}>
                       <div className="flex items-center gap-3 mb-4">
-                        <span className="text-gold text-xs font-semibold tracking-[0.1em] uppercase">
+                        <span className="text-bronze text-xs font-semibold tracking-[0.1em] uppercase">
                           {post.category}
                         </span>
-                        <span className="text-warm-gray/40">·</span>
-                        <span className="text-warm-gray/50 text-xs">
+                        <span className="text-ink-muted">·</span>
+                        <span className="text-ink-muted text-xs">
                           {estimateReadTime(post.content)}
                         </span>
                       </div>
-                      <h2 className="font-playfair text-lg md:text-xl text-cream font-medium mb-3 group-hover:text-gold transition-colors leading-snug">
+                      <h2 className="font-newsreader text-lg md:text-xl text-ink font-medium mb-3 group-hover:text-bronze transition-colors leading-snug">
                         {post.title}
                       </h2>
-                      <p className="text-cream/50 text-sm leading-relaxed mb-4">
+                      <p className="text-ink-muted text-sm leading-relaxed mb-4">
                         {post.excerpt}
                       </p>
                       <div className="flex items-center justify-between">
-                        <span className="text-warm-gray/40 text-xs">
+                        <span className="text-ink-muted text-xs">
                           {formatDate(post.date)}
                         </span>
-                        <span className="text-gold text-xs font-semibold tracking-[0.1em] uppercase opacity-0 group-hover:opacity-100 transition-opacity">
+                        <span className="text-bronze text-xs font-semibold tracking-[0.1em] uppercase opacity-0 group-hover:opacity-100 transition-opacity">
                           Read →
                         </span>
                       </div>
@@ -183,7 +183,7 @@ export default function BlogPage() {
 
       <NewsletterSignup
         heading="Get new posts delivered to your inbox"
-        className="bg-dark"
+        className="bg-paper"
       />
     </>
   );

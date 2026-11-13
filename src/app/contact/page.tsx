@@ -51,13 +51,13 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-14 md:py-20 bg-dark-deeper text-center">
+      <section className="py-14 md:py-20 bg-paper-deep text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
               Reach Out
             </p>
-            <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium">
+            <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium">
               Contact
             </h1>
           </ScrollFade>
@@ -67,7 +67,7 @@ export default function ContactPage() {
       <div className="gold-line" />
 
       {/* Quick Links */}
-      <section className="py-10 md:py-12 bg-dark">
+      <section className="py-10 md:py-12 bg-paper">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <div className="grid sm:grid-cols-3 gap-4">
             {quickLinks.map((link, i) => (
@@ -88,7 +88,7 @@ export default function ContactPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                     <div className="absolute bottom-0 left-0 right-0 p-5 text-center">
-                      <h3 className="font-playfair text-base text-white mb-1">
+                      <h3 className="font-newsreader text-base text-white mb-1">
                         {link.title}
                       </h3>
                       <p className="text-white/70 text-xs">{link.desc}</p>
@@ -108,7 +108,7 @@ export default function ContactPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                     <div className="absolute bottom-0 left-0 right-0 p-5 text-center">
-                      <h3 className="font-playfair text-base text-white mb-1">
+                      <h3 className="font-newsreader text-base text-white mb-1">
                         {link.title}
                       </h3>
                       <p className="text-white/70 text-xs">{link.desc}</p>
@@ -122,12 +122,12 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Form */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="text-center mb-10">
               <h2 className="section-heading">Send a Message</h2>
-              <p className="text-warm-gray mt-2">
+              <p className="text-ink-muted mt-2">
                 Fill out the form below and I&apos;ll get back to you as soon as I
                 can.
               </p>

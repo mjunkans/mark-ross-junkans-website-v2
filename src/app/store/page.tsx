@@ -125,13 +125,13 @@ export default function StorePage() {
       />
 
       {/* Hero */}
-      <section className="py-14 md:py-20 bg-dark-deeper text-center">
+      <section className="py-14 md:py-20 bg-paper-deep text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
               Digital Products
             </p>
-            <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium">
+            <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium">
               Store
             </h1>
           </ScrollFade>
@@ -141,19 +141,19 @@ export default function StorePage() {
       <div className="gold-line" />
 
       {/* Products */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {products.map((product, i) => (
               <ScrollFade key={product.title} delay={i * 100}>
                 <div
-                  className={`flex flex-col h-full border border-dark-border hover:border-gold/30 transition-all duration-300 ${
+                  className={`flex flex-col h-full border border-line hover:border-bronze/30 transition-all duration-300 ${
                     product.comingSoon ? "opacity-60" : "hover:-translate-y-1"
                   }`}
                 >
                   {/* Badge / Cover */}
                   {product.image ? (
-                    <div className="relative aspect-[3/4] overflow-hidden bg-dark-card">
+                    <div className="relative aspect-[3/4] overflow-hidden bg-surface">
                       <Image
                         src={product.image}
                         alt={`${product.title}, digital resource by Mark Ross Junkans`}
@@ -162,24 +162,24 @@ export default function StorePage() {
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       />
                       {product.label && (
-                        <span className="absolute top-3 left-3 px-3 py-1 bg-gold text-dark-deeper text-[10px] font-bold tracking-widest uppercase">
+                        <span className="absolute top-3 left-3 px-3 py-1 bg-navy text-paper text-[10px] font-bold tracking-widest uppercase">
                           {product.label}
                         </span>
                       )}
                     </div>
                   ) : (
-                    <div className="aspect-[3/4] bg-gradient-to-br from-dark-card to-dark-deeper flex flex-col justify-end p-6 relative">
+                    <div className="aspect-[3/4] bg-gradient-to-br from-surface to-paper-deep flex flex-col justify-end p-6 relative">
                       {product.comingSoon && (
-                        <span className="absolute top-3 left-3 px-3 py-1 bg-gold text-dark-deeper text-[10px] font-bold tracking-widest uppercase">
+                        <span className="absolute top-3 left-3 px-3 py-1 bg-navy text-paper text-[10px] font-bold tracking-widest uppercase">
                           Coming Soon
                         </span>
                       )}
                       {product.label && !product.comingSoon && (
-                        <span className="text-cream/40 text-xs tracking-widest uppercase mb-2">
+                        <span className="text-ink-muted text-xs tracking-widest uppercase mb-2">
                           {product.label}
                         </span>
                       )}
-                      <h3 className="font-playfair text-xl text-cream font-medium">
+                      <h3 className="font-newsreader text-xl text-ink font-medium">
                         {product.title}
                       </h3>
                     </div>
@@ -187,14 +187,14 @@ export default function StorePage() {
 
                   {/* Content */}
                   <div className="flex flex-col flex-1 p-6">
-                    <p className="text-cream/60 text-sm leading-relaxed mb-4">
+                    <p className="text-ink-muted text-sm leading-relaxed mb-4">
                       {product.desc}
                     </p>
 
-                    <p className="font-playfair text-lg text-cream mb-4">
+                    <p className="font-newsreader text-lg text-ink mb-4">
                       {product.price}{" "}
                       {product.priceNote && (
-                        <span className="text-warm-gray text-sm font-inter">
+                        <span className="text-ink-muted text-sm font-inter">
                           / {product.priceNote}
                         </span>
                       )}
@@ -204,7 +204,7 @@ export default function StorePage() {
                       {product.features.map((f) => (
                         <li
                           key={f}
-                          className="text-cream/50 text-sm pl-5 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold"
+                          className="text-ink-muted text-sm pl-5 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold"
                         >
                           {f}
                         </li>
@@ -216,12 +216,12 @@ export default function StorePage() {
                         href={product.buyLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="lemonsqueezy-button block w-full text-center px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                        className="lemonsqueezy-button block w-full text-center px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                       >
                         {product.buyLabel}
                       </a>
                     ) : (
-                      <span className="block w-full text-center px-6 py-3 bg-dark-border text-cream/40 font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
+                      <span className="block w-full text-center px-6 py-3 bg-line text-ink-muted font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
                         {product.buyLabel}
                       </span>
                     )}
@@ -233,18 +233,18 @@ export default function StorePage() {
 
           {/* Complete bundle upsell */}
           <ScrollFade delay={400}>
-            <div className="mt-10 p-6 md:p-8 border border-gold/30 text-center">
-              <p className="font-playfair text-lg text-cream mb-2">
+            <div className="mt-10 p-6 md:p-8 border border-bronze/30 text-center">
+              <p className="font-newsreader text-lg text-ink mb-2">
                 Need the complete AI Prompts for Pastors package?
               </p>
-              <p className="text-cream/60 text-sm mb-6">
+              <p className="text-ink-muted text-sm mb-6">
                 Get all prompts, advanced templates, and bonus resources.
               </p>
               <a
                 href="https://mrjbooks.lemonsqueezy.com/checkout/buy/ec09c449-4786-43d9-bdf4-693e54b978a0"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="lemonsqueezy-button inline-block px-8 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                className="lemonsqueezy-button inline-block px-8 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
               >
                 Get Complete Package ($47)
               </a>
@@ -255,7 +255,7 @@ export default function StorePage() {
 
       <NewsletterSignup
         heading="Get notified when new resources launch"
-        className="bg-dark-deeper"
+        className="bg-paper-deep"
       />
 
       {/* JSON-LD */}

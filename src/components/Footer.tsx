@@ -1,12 +1,11 @@
 import Link from "next/link";
 
 const navLinks = [
-  { href: "/", label: "Home" },
   { href: "/books", label: "Books" },
-  { href: "/about", label: "About" },
+  { href: "/blog", label: "Essays" },
   { href: "/speaking", label: "Speaking" },
-  { href: "/blog", label: "Blog" },
   { href: "/podcast", label: "Podcast" },
+  { href: "/about", label: "About" },
   { href: "/store", label: "Store" },
   { href: "/contact", label: "Contact" },
 ];
@@ -17,74 +16,74 @@ const socialLinks = [
     label: "Amazon",
   },
   {
-    href: "https://www.facebook.com/profile.php?id=61579646231991",
-    label: "Facebook",
+    href: "https://substack.com/@markrossjunkans",
+    label: "Substack",
   },
-  { href: "https://x.com/mjunkans", label: "X" },
   {
     href: "https://www.linkedin.com/in/markjunkans",
     label: "LinkedIn",
   },
+  { href: "https://x.com/mjunkans", label: "X" },
   {
-    href: "https://substack.com/@markrossjunkans",
-    label: "Substack",
+    href: "https://www.facebook.com/profile.php?id=61579646231991",
+    label: "Facebook",
   },
 ];
 
+const linkClass = "py-2 text-sand/75 transition-colors hover:text-brass";
+
 export default function Footer() {
   return (
-    <footer className="bg-dark-deeper border-t border-dark-border">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-16">
-        {/* Nav links */}
-        <nav className="mb-8">
-          <ul className="flex flex-wrap justify-center gap-4 md:gap-8">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="text-xs font-medium tracking-[0.1em] uppercase text-cream/60 hover:text-gold transition-colors"
-                >
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
+    <footer className="bg-navy text-sand border-t border-sand/15">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 md:py-14">
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+          <Link
+            href="/"
+            className="font-newsreader text-2xl font-medium text-sand transition-colors hover:text-brass"
+          >
+            Mark Ross Junkans
+          </Link>
 
-        {/* Social links */}
-        <div className="flex justify-center gap-6 mb-8">
-          {socialLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-cream/50 hover:text-gold transition-colors"
-            >
-              {link.label}
-            </a>
-          ))}
+          <div className="flex flex-col gap-4 md:items-end">
+            <nav aria-label="Footer">
+              <ul className="flex flex-wrap gap-x-7 gap-y-1 text-[15px]">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className={`inline-block ${linkClass}`}>
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <ul className="flex flex-wrap gap-x-7 gap-y-1 text-[15px]">
+              {socialLinks.map((link) => (
+                <li key={link.label}>
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`inline-block ${linkClass}`}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
-        {/* Legal links */}
-        <div className="flex justify-center gap-3 text-xs text-cream/40 mb-6">
-          <Link href="/privacy" className="hover:text-gold transition-colors">
-            Privacy Policy
-          </Link>
-          <span>|</span>
-          <Link href="/terms" className="hover:text-gold transition-colors">
-            Terms of Use
-          </Link>
-          <span>|</span>
-          <Link href="/contact" className="hover:text-gold transition-colors">
-            Contact
-          </Link>
+        <div className="mt-10 flex flex-col gap-3 border-t border-sand/15 pt-6 text-sm text-sand/60 sm:flex-row sm:items-center sm:justify-between">
+          <p>&copy; 2026 Mark Ross Junkans. All rights reserved.</p>
+          <div className="flex gap-6">
+            <Link href="/privacy" className="transition-colors hover:text-brass">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-brass">
+              Terms of Use
+            </Link>
+          </div>
         </div>
-
-        {/* Copyright */}
-        <p className="text-center text-xs text-cream/30">
-          &copy; 2026 Mark Ross Junkans. All rights reserved.
-        </p>
       </div>
     </footer>
   );

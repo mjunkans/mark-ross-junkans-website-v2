@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import ScrollFade from "@/components/ScrollFade";
+import { ventures } from "@/data/ventures";
+import { faqs } from "@/data/faqs";
 
 export const metadata: Metadata = {
   title: "About Mark | Christian Author & Entrepreneur",
@@ -49,34 +51,11 @@ const socialLinks = [
   },
 ];
 
-const ventures = [
-  {
-    name: "Advira.ai",
-    desc: "AI consulting & implementation",
-    href: "https://advira.ai",
-  },
-  {
-    name: "CrossConnect Ministries",
-    desc: "Bible studies written, translated, and freely distributed in 28+ languages",
-    href: "https://crossconnect-website.vercel.app",
-  },
-  {
-    name: "Flagship Resources",
-    desc: "Petroleum operations & international trade",
-    href: "https://flagshipresources.com",
-  },
-  {
-    name: "PJ-IC, Inc.",
-    desc: "International project development",
-    href: "https://pjic.com",
-  },
-];
-
 export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="flex flex-col md:flex-row items-center gap-10 md:gap-16">
@@ -96,22 +75,22 @@ export default function AboutPage() {
 
               {/* Intro */}
               <div className="flex-1 text-center md:text-left">
-                <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium mb-6">
+                <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium mb-6">
                   About Mark
                 </h1>
-                <div className="w-16 h-[2px] bg-gold mb-8 mx-auto md:mx-0" />
-                <p className="text-cream/70 text-lg leading-relaxed mb-6">
+                <div className="w-16 h-[2px] bg-navy mb-8 mx-auto md:mx-0" />
+                <p className="text-ink-muted text-lg leading-relaxed mb-6">
                   I do a lot of things. Some of them make money. Some of them
                   make sense. The overlap is smaller than you&apos;d think.
                 </p>
-                <p className="text-cream/70 leading-relaxed mb-6">
+                <p className="text-ink-muted leading-relaxed mb-6">
                   I&apos;m an ordained pastor who writes books, builds businesses,
                   runs very long distances, and tries to follow
                   Jesus in a world that&apos;s changing faster than any of us
                   expected. I live in Houston with my wife Natalia. That last
                   part is the most important thing on this page.
                 </p>
-                <p className="text-cream/70 leading-relaxed">
+                <p className="text-ink-muted leading-relaxed">
                   The question that drives all of it: how do you do faithful
                   work in a world that&apos;s automating everything? I don&apos;t
                   have a clean answer. But I keep showing up to the question.
@@ -125,18 +104,17 @@ export default function AboutPage() {
       <div className="gold-line" />
 
       {/* Bio */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-8">
-              The Full Story <span className="text-gold">(Abridged)</span>
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-8">
+              The Full Story <span className="text-bronze">(Abridged)</span>
             </h2>
 
-            <div className="space-y-6 text-cream/70 leading-relaxed">
+            <div className="space-y-6 text-ink-muted leading-relaxed">
               <p>
                 I started in small business, moved into missions, then non-profit
-                work, then international development, then construction, then
-                then energy and AI. If you&apos;re looking for a clean
+                work, then international development, then construction, then energy and AI. If you&apos;re looking for a clean
                 career arc, this isn&apos;t it. Now, through various ventures and partnerships,
                 I&apos;m doing all of it at once. It&apos;s exciting.
               </p>
@@ -175,10 +153,10 @@ export default function AboutPage() {
       </section>
 
       {/* Ventures */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-10 text-center">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-10 text-center">
               Ventures &amp; Projects
             </h2>
           </ScrollFade>
@@ -186,14 +164,14 @@ export default function AboutPage() {
           <div className="grid sm:grid-cols-2 gap-6">
             {ventures.map((v, i) => (
               <ScrollFade key={v.name} delay={i * 100}>
-                <div className="p-6 border border-dark-border hover:border-gold/30 transition-colors">
-                  <h3 className="font-playfair text-lg text-gold mb-2">
+                <div className="p-6 border border-line hover:border-bronze/30 transition-colors">
+                  <h3 className="font-newsreader text-lg text-bronze mb-2">
                     {v.href ? (
                       <a
                         href={v.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-gold-light transition-colors"
+                        className="hover:text-bronze-dark transition-colors"
                       >
                         {v.name} →
                       </a>
@@ -201,7 +179,7 @@ export default function AboutPage() {
                       v.name
                     )}
                   </h3>
-                  <p className="text-cream/60 text-sm">{v.desc}</p>
+                  <p className="text-ink-muted text-sm">{v.desc}</p>
                 </div>
               </ScrollFade>
             ))}
@@ -210,10 +188,10 @@ export default function AboutPage() {
       </section>
 
       {/* Social / Connect */}
-      <section className="py-16 md:py-20 bg-dark">
+      <section className="py-16 md:py-20 bg-paper">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl text-cream mb-8">
+            <h2 className="font-newsreader text-2xl text-ink mb-8">
               Connect with Mark
             </h2>
             <div className="flex flex-wrap justify-center gap-4">
@@ -223,7 +201,7 @@ export default function AboutPage() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3 border border-dark-border text-cream/70 hover:border-gold hover:text-gold font-medium text-xs tracking-[0.1em] uppercase transition-colors"
+                  className="px-6 py-3 border border-line text-ink-muted hover:border-bronze hover:text-bronze font-medium text-xs tracking-[0.1em] uppercase transition-colors"
                 >
                   {link.label}
                 </a>
@@ -233,7 +211,7 @@ export default function AboutPage() {
             <div className="mt-10">
               <Link
                 href="/speaking"
-                className="text-gold text-sm hover:text-gold-light transition-colors"
+                className="text-bronze text-sm hover:text-bronze-dark transition-colors"
               >
                 Want Mark to speak at your event? →
               </Link>
@@ -241,6 +219,40 @@ export default function AboutPage() {
           </ScrollFade>
         </div>
       </section>
+
+      {/* FAQ (moved from the homepage) */}
+      <section className="py-16 md:py-20 bg-paper-deep">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6">
+          <h2 className="section-heading text-center mb-12">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-6">
+            {faqs.map((faq) => (
+              <div key={faq.question} className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">
+                  {faq.question}
+                </h3>
+                <p className="text-ink-muted leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: { "@type": "Answer", text: faq.answer },
+            })),
+          }),
+        }}
+      />
     </>
   );
 }

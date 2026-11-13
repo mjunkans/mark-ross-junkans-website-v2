@@ -12,21 +12,21 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <section className="py-16 md:py-24 bg-dark-deeper">
+    <section className="py-16 md:py-24 bg-paper-deep">
       <div className="max-w-3xl mx-auto px-4 sm:px-6">
         <ScrollFade>
-          <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium mb-8">
+          <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium mb-8">
             Terms of Use
           </h1>
-          <div className="w-16 h-[2px] bg-gold mb-10" />
+          <div className="w-16 h-[2px] bg-navy mb-10" />
 
-          <div className="space-y-8 text-cream/70 leading-relaxed">
-            <p className="text-cream/50 text-sm">
+          <div className="space-y-8 text-ink-muted leading-relaxed">
+            <p className="text-ink-muted text-sm">
               Last updated: February 24, 2026
             </p>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Acceptance of Terms
               </h2>
               <p>
@@ -37,7 +37,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Use of Content
               </h2>
               <p>
@@ -50,7 +50,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Digital Products
               </h2>
               <p>
@@ -62,7 +62,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 External Links
               </h2>
               <p>
@@ -73,7 +73,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Accuracy
               </h2>
               <p>
@@ -81,7 +81,7 @@ export default function TermsPage() {
                 we&apos;re human. If you spot an error, let us know through the{" "}
                 <a
                   href="/contact"
-                  className="text-gold hover:text-gold-light transition-colors"
+                  className="text-bronze hover:text-bronze-dark transition-colors"
                 >
                   contact page
                 </a>
@@ -90,7 +90,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Limitation of Liability
               </h2>
               <p>
@@ -101,7 +101,7 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">Changes</h2>
+              <h2 className="font-newsreader text-xl text-ink mb-3">Changes</h2>
               <p>
                 These terms may be updated from time to time. Continued use of the
                 site constitutes acceptance of any changes.
@@ -109,12 +109,12 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">Contact</h2>
+              <h2 className="font-newsreader text-xl text-ink mb-3">Contact</h2>
               <p>
                 Questions?{" "}
                 <a
                   href="/contact"
-                  className="text-gold hover:text-gold-light transition-colors"
+                  className="text-bronze hover:text-bronze-dark transition-colors"
                 >
                   Get in touch
                 </a>

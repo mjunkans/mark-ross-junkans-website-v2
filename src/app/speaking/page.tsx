@@ -84,13 +84,13 @@ export default function SpeakingPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-14 md:py-20 bg-dark-deeper text-center">
+      <section className="py-14 md:py-20 bg-paper-deep text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
               Engagements
             </p>
-            <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium">
+            <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium">
               Speaking &amp; Media
             </h1>
           </ScrollFade>
@@ -100,12 +100,12 @@ export default function SpeakingPage() {
       <div className="gold-line" />
 
       {/* About the Speaker */}
-      <section className="py-12 md:py-20 bg-dark">
+      <section className="py-12 md:py-20 bg-paper">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="flex flex-col md:flex-row items-start gap-8 md:gap-14">
               <div className="flex-shrink-0 mx-auto md:mx-0">
-                <div className="relative w-[220px] h-[280px] md:w-[260px] md:h-[340px] overflow-hidden border border-dark-border">
+                <div className="relative w-[220px] h-[280px] md:w-[260px] md:h-[340px] overflow-hidden border border-line">
                   <Image
                     src="/images/mark-headshot.png"
                     alt="Mark Ross Junkans, Christian speaker on faith and technology"
@@ -116,37 +116,37 @@ export default function SpeakingPage() {
                 </div>
               </div>
               <div className="text-center md:text-left flex-1">
-                <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-3">
+                <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-3">
                   About the Speaker
                 </p>
-                <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-5">
+                <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-5">
                   Mark Ross Junkans
                 </h2>
-                <p className="text-cream/70 leading-relaxed mb-6">
+                <p className="text-ink-muted leading-relaxed mb-6">
                   Mark writes and speaks about what happens when faith meets
                   technology, when business meets mission, and when the world
                   changes faster than our church culture has been ready to engage.
                 </p>
                 <div className="grid grid-cols-2 gap-x-8 gap-y-4 text-sm">
                   <div>
-                    <p className="text-gold font-semibold mb-1">Background</p>
-                    <p className="text-cream/50">20+ years building ventures across 4 continents</p>
+                    <p className="text-bronze font-semibold mb-1">Background</p>
+                    <p className="text-ink-muted">20+ years building ventures across 4 continents</p>
                   </div>
                   <div>
-                    <p className="text-gold font-semibold mb-1">Ministry</p>
-                    <p className="text-cream/50">Ordained pastor, cross-cultural mission leader</p>
+                    <p className="text-bronze font-semibold mb-1">Ministry</p>
+                    <p className="text-ink-muted">Ordained pastor, cross-cultural mission leader</p>
                   </div>
                   <div>
-                    <p className="text-gold font-semibold mb-1">Author</p>
-                    <p className="text-cream/50">4 books on faith, AI, and devotional life</p>
+                    <p className="text-bronze font-semibold mb-1">Author</p>
+                    <p className="text-ink-muted">4 books on faith, AI, and devotional life</p>
                   </div>
                   <div>
-                    <p className="text-gold font-semibold mb-1">Endurance</p>
-                    <p className="text-cream/50">3x Ironman, ultramarathon runner</p>
+                    <p className="text-bronze font-semibold mb-1">Endurance</p>
+                    <p className="text-ink-muted">3x Ironman, ultramarathon runner</p>
                   </div>
                 </div>
-                <div className="mt-6 pt-6 border-t border-dark-border">
-                  <p className="text-cream/40 text-sm italic leading-relaxed">
+                <div className="mt-6 pt-6 border-t border-line">
+                  <p className="text-ink-muted text-sm italic leading-relaxed">
                     &ldquo;He brings the kind of honesty that comes from getting
                     things wrong enough times to know what right looks like.&rdquo;
                   </p>
@@ -158,7 +158,7 @@ export default function SpeakingPage() {
       </section>
 
       {/* Speaking Topics */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <h2 className="section-heading text-center mb-12">Speaking Topics</h2>
@@ -167,11 +167,11 @@ export default function SpeakingPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {topics.map((topic, i) => (
               <ScrollFade key={topic.title} delay={i * 80}>
-                <div className="p-6 md:p-8 bg-dark-card border border-dark-border hover:border-gold/30 transition-colors h-full">
-                  <h3 className="font-playfair text-lg text-gold mb-3">
+                <div className="p-6 md:p-8 bg-surface border border-line hover:border-bronze/30 transition-colors h-full">
+                  <h3 className="font-newsreader text-lg text-bronze mb-3">
                     {topic.title}
                   </h3>
-                  <p className="text-cream/60 text-sm leading-relaxed">
+                  <p className="text-ink-muted text-sm leading-relaxed">
                     {topic.desc}
                   </p>
                 </div>
@@ -182,7 +182,7 @@ export default function SpeakingPage() {
       </section>
 
       {/* Engagement Types */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <h2 className="section-heading text-center mb-12">
@@ -203,7 +203,7 @@ export default function SpeakingPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
-                    <h3 className="font-playfair text-base text-white mb-1">
+                    <h3 className="font-newsreader text-base text-white mb-1">
                       {e.title}
                     </h3>
                     <p className="text-white/70 text-xs">{e.desc}</p>
@@ -216,12 +216,12 @@ export default function SpeakingPage() {
       </section>
 
       {/* Booking Form */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="text-center mb-10">
               <h2 className="section-heading">Request an Appearance</h2>
-              <p className="text-warm-gray mt-2">
+              <p className="text-ink-muted mt-2">
                 Fill out the form below and we&apos;ll respond within 2–3 business
                 days.
               </p>
@@ -235,32 +235,32 @@ export default function SpeakingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <h2 className="section-heading text-center mb-12">Frequently Asked Questions</h2>
           </ScrollFade>
           <div className="space-y-6">
             <ScrollFade delay={0}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">What topics does Mark speak on?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">What topics does Mark speak on?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   Mark speaks on faith and technology, AI ethics for churches, business as mission, the persecuted church and the church in the West, endurance and leadership, raising kids in a world of AI, pastoring in the digital age, and starting ventures from nothing. He develops custom presentations tailored to each audience.
                 </p>
               </div>
             </ScrollFade>
             <ScrollFade delay={100}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">How do I book Mark for a speaking engagement?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">How do I book Mark for a speaking engagement?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   Fill out the speaking request form above with details about your event: date, audience, format, and topic preferences. Mark&apos;s team typically responds within 2–3 business days. You can also reach out directly through the contact page.
                 </p>
               </div>
             </ScrollFade>
             <ScrollFade delay={200}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">Does Mark speak at churches?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">Does Mark speak at churches?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   Yes! Mark regularly speaks at churches, delivering Sunday messages and sermon series. His most requested church topics include faith in an age of AI, the return of mystery, and what the persecuted church can teach the Western church about courage and conviction.
                 </p>
               </div>
@@ -282,7 +282,7 @@ export default function SpeakingPage() {
             url: "https://markrossjunkans.com/speaking",
             speakable: {
               "@type": "SpeakableSpecification",
-              cssSelector: ["h1", "h2", ".text-cream\\/70"],
+              cssSelector: ["h1", "h2", ".text-ink\\/70"],
             },
             author: {
               "@type": "Person",

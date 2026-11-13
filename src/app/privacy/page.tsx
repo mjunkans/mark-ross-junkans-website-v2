@@ -12,21 +12,21 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <section className="py-16 md:py-24 bg-dark-deeper">
+    <section className="py-16 md:py-24 bg-paper-deep">
       <div className="max-w-3xl mx-auto px-4 sm:px-6">
         <ScrollFade>
-          <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium mb-8">
+          <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium mb-8">
             Privacy Policy
           </h1>
-          <div className="w-16 h-[2px] bg-gold mb-10" />
+          <div className="w-16 h-[2px] bg-navy mb-10" />
 
-          <div className="space-y-8 text-cream/70 leading-relaxed">
-            <p className="text-cream/50 text-sm">
+          <div className="space-y-8 text-ink-muted leading-relaxed">
+            <p className="text-ink-muted text-sm">
               Last updated: February 24, 2026
             </p>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">Overview</h2>
+              <h2 className="font-newsreader text-xl text-ink mb-3">Overview</h2>
               <p>
                 This website (markrossjunkans.com) is the personal website of Mark
                 Ross Junkans. Your privacy matters. This policy explains what
@@ -35,22 +35,22 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Information Collected
               </h2>
               <p className="mb-3">
-                <strong className="text-cream">Contact forms:</strong> When you
+                <strong className="text-ink">Contact forms:</strong> When you
                 submit a contact or speaking request form, we collect your name,
                 email address, and message content. This information is used solely
                 to respond to your inquiry.
               </p>
               <p className="mb-3">
-                <strong className="text-cream">Newsletter signup:</strong> If you
+                <strong className="text-ink">Newsletter signup:</strong> If you
                 subscribe to the newsletter, we collect your email address to send
                 you updates about new books, writing, and events.
               </p>
               <p>
-                <strong className="text-cream">Analytics:</strong> This site may
+                <strong className="text-ink">Analytics:</strong> This site may
                 use basic analytics to understand traffic patterns (pages visited,
                 general location). No personally identifiable information is
                 collected through analytics.
@@ -58,7 +58,7 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 How Information Is Used
               </h2>
               <ul className="list-disc list-inside space-y-2">
@@ -72,7 +72,7 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Third-Party Services
               </h2>
               <p>
@@ -84,7 +84,7 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">Cookies</h2>
+              <h2 className="font-newsreader text-xl text-ink mb-3">Cookies</h2>
               <p>
                 This site uses minimal cookies necessary for basic functionality.
                 No tracking cookies are used for advertising purposes.
@@ -92,7 +92,7 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">
+              <h2 className="font-newsreader text-xl text-ink mb-3">
                 Unsubscribing
               </h2>
               <p>
@@ -102,12 +102,12 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="font-playfair text-xl text-cream mb-3">Contact</h2>
+              <h2 className="font-newsreader text-xl text-ink mb-3">Contact</h2>
               <p>
                 Questions about this policy? Reach out via the{" "}
                 <a
                   href="/contact"
-                  className="text-gold hover:text-gold-light transition-colors"
+                  className="text-bronze hover:text-bronze-dark transition-colors"
                 >
                   contact page
                 </a>

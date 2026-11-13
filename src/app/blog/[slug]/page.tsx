@@ -67,7 +67,7 @@ function renderContent(content: string) {
       elements.push(
         <h2
           key={key++}
-          className="font-playfair text-2xl md:text-3xl text-cream font-medium mt-12 mb-6"
+          className="font-newsreader text-[28px] md:text-[34px] leading-tight text-ink font-normal mt-14 mb-5"
         >
           {line.slice(3)}
         </h2>
@@ -80,7 +80,7 @@ function renderContent(content: string) {
       const rendered = parts.map((part, j) => {
         if (part.startsWith("**") && part.endsWith("**")) {
           return (
-            <strong key={j} className="text-cream font-semibold">
+            <strong key={j} className="text-ink font-semibold">
               {part.slice(2, -2)}
             </strong>
           );
@@ -92,7 +92,7 @@ function renderContent(content: string) {
       });
 
       elements.push(
-        <p key={key++} className="text-cream/70 leading-relaxed mb-6">
+        <p key={key++} className="text-ink text-lg md:text-[19px] leading-[1.75] mb-6">
           {rendered}
         </p>
       );
@@ -113,22 +113,22 @@ export default async function BlogPostPage({ params }: PageProps) {
   return (
     <>
       {/* Header */}
-      <section className="relative py-12 md:py-16 bg-dark-deeper">
+      <section className="relative py-12 md:py-16 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
             <div className="flex items-center justify-center gap-4 mb-6">
-              <span className="flex items-center gap-2 text-gold text-xs font-semibold tracking-[0.1em] uppercase">
+              <span className="flex items-center gap-2 text-bronze text-xs font-semibold tracking-[0.1em] uppercase">
                 <span className={`inline-block w-2 h-2 rounded-full ${getCategoryDotColor(post.category)}`} />
                 {post.category}
               </span>
-              <span className="text-warm-gray text-xs">
+              <span className="text-ink-muted text-xs">
                 {formatDate(post.date)}
               </span>
             </div>
-            <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-cream font-medium mb-6 leading-tight">
+            <h1 className="font-newsreader text-4xl sm:text-5xl md:text-[56px] text-ink font-normal mb-6 leading-[1.1] tracking-[-0.01em]">
               {post.title}
             </h1>
-            <p className="text-cream/60 text-lg leading-relaxed">
+            <p className="text-ink-muted text-lg leading-relaxed">
               {post.excerpt}
             </p>
           </ScrollFade>
@@ -138,27 +138,27 @@ export default async function BlogPostPage({ params }: PageProps) {
       <div className="gold-line" />
 
       {/* Content */}
-      <article className="py-8 md:py-10 bg-dark">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6">
+      <article className="py-10 md:py-14 bg-paper">
+        <div className="max-w-[680px] mx-auto px-5 sm:px-6">
           {renderContent(post.content)}
         </div>
       </article>
 
       {/* Back to blog */}
-      <section className="py-12 bg-dark-deeper">
+      <section className="py-12 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <Link
             href="/blog"
-            className="text-gold text-sm font-semibold tracking-[0.1em] uppercase hover:text-gold-light transition-colors"
+            className="text-bronze text-sm font-semibold tracking-[0.1em] uppercase hover:text-bronze-dark transition-colors"
           >
-            ← Back to Blog
+            ← All essays
           </Link>
         </div>
       </section>
 
       <NewsletterSignup
         heading="Enjoyed this? Get new posts in your inbox"
-        className="bg-dark"
+        className="bg-paper"
       />
 
       {/* JSON-LD */}

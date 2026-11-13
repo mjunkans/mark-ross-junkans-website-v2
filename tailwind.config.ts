@@ -21,30 +21,32 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        dark: {
-          DEFAULT: "#1a1a1a",
-          deeper: "#0f0f0f",
-          card: "#242424",
-          border: "#333333",
+        // Light, paper-toned palette
+        paper: {
+          DEFAULT: "#F6F2EA",
+          deep: "#EDE7DA",
         },
-        gold: {
-          DEFAULT: "#c4a24d",
-          light: "#d4a853",
-          dark: "#a88a3d",
+        surface: "#FFFFFF",
+        line: "#D9D2C5",
+        ink: {
+          DEFAULT: "#1A1F2E",
+          muted: "#4A5266",
         },
-        cream: {
-          DEFAULT: "#f5f0e8",
-          dark: "#e0d8cc",
-          muted: "#b8b0a4",
+        bronze: {
+          DEFAULT: "#7A5A12",
+          dark: "#5E4409",
         },
-        warm: {
-          gray: "#8a8278",
-          light: "#a89f94",
+        // Navy bands and the colours that sit on them
+        navy: "#0D1322",
+        sand: "#F2EFE8",
+        brass: {
+          DEFAULT: "#D4AF5F",
+          dark: "#C4A24D",
         },
       },
       fontFamily: {
-        playfair: ["Playfair Display", "Georgia", "serif"],
-        inter: ["Inter", "system-ui", "sans-serif"],
+        inter: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
+        newsreader: ["var(--font-newsreader)", "Georgia", "serif"],
       },
       animation: {
         "fade-in": "fadeIn 0.6s ease-out forwards",

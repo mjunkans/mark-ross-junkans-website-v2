@@ -6,12 +6,45 @@ interface NewsletterSignupProps {
   heading?: string;
   className?: string;
   variant?: "default" | "compact";
+  /** Compact variant only: colour treatment for the surface it sits on. */
+  tone?: "dark" | "light" | "navy";
+  /** Compact variant only: submit button text. */
+  buttonLabel?: string;
 }
+
+const compactTones = {
+  dark: {
+    input:
+      "flex-1 px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors text-sm",
+    button:
+      "px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors disabled:opacity-50",
+    success: "text-green-800",
+    error: "text-red-700",
+  },
+  light: {
+    input:
+      "sm:flex-1 min-w-0 h-14 px-4 bg-white border border-ink/40 rounded text-ink text-base placeholder:text-[#6B7285] focus:border-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-ink/30 transition-colors",
+    button:
+      "h-14 px-6 bg-navy hover:bg-ink text-paper font-semibold text-base rounded transition-colors disabled:opacity-50",
+    success: "text-green-800",
+    error: "text-red-700",
+  },
+  navy: {
+    input:
+      "sm:flex-1 min-w-0 h-14 px-4 bg-white border border-white rounded text-ink text-base placeholder:text-[#6B7285] focus:outline-none focus-visible:ring-2 focus-visible:ring-brass transition-colors",
+    button:
+      "h-14 px-6 bg-brass hover:bg-brass-dark text-navy font-semibold text-base rounded transition-colors disabled:opacity-50",
+    success: "text-green-300",
+    error: "text-red-300",
+  },
+} as const;
 
 export default function NewsletterSignup({
   heading = "Stay in the loop",
   className = "",
   variant = "default",
+  tone = "dark",
+  buttonLabel = "Subscribe",
 }: NewsletterSignupProps) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -53,6 +86,7 @@ export default function NewsletterSignup({
   };
 
   if (variant === "compact") {
+    const t = compactTones[tone];
     return (
       <div className={className}>
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
@@ -61,19 +95,20 @@ export default function NewsletterSignup({
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Your email address"
+            aria-label="Email address"
             required
-            className="flex-1 px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors text-sm"
+            className={t.input}
           />
           <button
             type="submit"
             disabled={status === "loading"}
-            className="px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors disabled:opacity-50"
+            className={t.button}
           >
-            {status === "loading" ? "..." : "Subscribe"}
+            {status === "loading" ? "..." : buttonLabel}
           </button>
         </form>
         {status !== "idle" && status !== "loading" && (
-          <p className={`mt-2 text-sm ${status === "success" ? "text-green-400" : "text-red-400"}`}>
+          <p role="status" className={`mt-2 text-sm ${status === "success" ? t.success : t.error}`}>
             {message}
           </p>
         )}
@@ -84,16 +119,16 @@ export default function NewsletterSignup({
   return (
     <section className={`py-16 md:py-20 ${className}`}>
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="bg-dark-card border border-dark-border p-8 md:p-12 relative overflow-hidden">
+        <div className="bg-surface border border-line p-8 md:p-12 relative overflow-hidden">
           {/* Gold accent */}
-          <div className="absolute left-0 top-0 bottom-0 w-1 bg-gold" />
+          <div className="absolute left-0 top-0 bottom-0 w-1 bg-navy" />
           
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div>
-              <h3 className="font-playfair text-xl md:text-2xl text-cream mb-2">
+              <h3 className="font-newsreader text-xl md:text-2xl text-ink mb-2">
                 {heading}
               </h3>
-              <p className="text-warm-gray text-sm">
+              <p className="text-ink-muted text-sm">
                 Occasional emails about faith, tech, and whatever I&apos;m thinking about.
               </p>
             </div>
@@ -105,12 +140,12 @@ export default function NewsletterSignup({
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
                 required
-                className="px-4 py-3 bg-dark border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors text-sm min-w-[250px]"
+                className="px-4 py-3 bg-paper border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors text-sm min-w-[250px]"
               />
               <button
                 type="submit"
                 disabled={status === "loading"}
-                className="px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors disabled:opacity-50 whitespace-nowrap"
+                className="px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors disabled:opacity-50 whitespace-nowrap"
               >
                 {status === "loading" ? "Subscribing..." : "Sign Up"}
               </button>
@@ -118,7 +153,7 @@ export default function NewsletterSignup({
           </div>
 
           {status !== "idle" && status !== "loading" && (
-            <p className={`mt-4 text-sm ${status === "success" ? "text-green-400" : "text-red-400"}`}>
+            <p className={`mt-4 text-sm ${status === "success" ? "text-green-800" : "text-red-700"}`}>
               {message}
             </p>
           )}

@@ -35,19 +35,19 @@ export default function AIEthicsCoursePage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-20 md:py-28 bg-dark-deeper text-center">
+      <section className="py-20 md:py-28 bg-paper-deep text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-6">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-6">
               Video Course
             </p>
-            <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-cream font-medium mb-6 leading-tight">
+            <h1 className="font-newsreader text-3xl sm:text-4xl md:text-5xl text-ink font-medium mb-6 leading-tight">
               Lead Your Church Through AI With Confidence, Clarity, and Biblical Wisdom
             </h1>
-            <p className="text-cream/70 text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+            <p className="text-ink-muted text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
               A 5-module video course for pastors and church leaders navigating the most important technology conversation of our generation.
             </p>
-            <span className="inline-block px-8 py-4 bg-dark-border text-cream/40 font-semibold text-xs tracking-[0.12em] uppercase cursor-not-allowed">
+            <span className="inline-block px-8 py-4 bg-line text-ink-muted font-semibold text-xs tracking-[0.12em] uppercase cursor-not-allowed">
               Coming Soon
             </span>
           </ScrollFade>
@@ -57,13 +57,13 @@ export default function AIEthicsCoursePage() {
       <div className="gold-line" />
 
       {/* Problem */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-8">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-8">
               Your Congregation Is Using AI. Right Now.
             </h2>
-            <div className="space-y-5 text-cream/70 leading-relaxed">
+            <div className="space-y-5 text-ink-muted leading-relaxed">
               <p>
                 Students are using ChatGPT for Bible study homework. Business owners are implementing AI in their companies. Parents are asking Alexa for parenting advice.
               </p>
@@ -71,13 +71,13 @@ export default function AIEthicsCoursePage() {
                 And they&apos;re asking you questions: &ldquo;Is AI sinful?&rdquo; &ldquo;Can I use it for sermon prep?&rdquo; &ldquo;What does the Bible say about this?&rdquo; &ldquo;Will my job be taken by a robot?&rdquo;
               </p>
               <p>
-                <strong className="text-cream">Here&apos;s the uncomfortable truth: most pastors don&apos;t have good answers.</strong>
+                <strong className="text-ink">Here&apos;s the uncomfortable truth: most pastors don&apos;t have good answers.</strong>
               </p>
               <p>
                 Not because you&apos;re not smart. But because nobody&apos;s equipped you to think theologically about AI. AI ethics wasn&apos;t in the seminary curriculum.
               </p>
               <p>
-                <strong className="text-cream">If you don&apos;t lead them, someone else will.</strong> And right now, your congregation is getting their answers from Silicon Valley, YouTube, and wherever else they can find them.
+                <strong className="text-ink">If you don&apos;t lead them, someone else will.</strong> And right now, your congregation is getting their answers from Silicon Valley, YouTube, and wherever else they can find them.
               </p>
             </div>
           </ScrollFade>
@@ -85,13 +85,13 @@ export default function AIEthicsCoursePage() {
       </section>
 
       {/* Curriculum */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               The Curriculum
             </h2>
-            <p className="text-cream/70 leading-relaxed mb-10">
+            <p className="text-ink-muted leading-relaxed mb-10">
               95 minutes of focused, practical content. Watch at your own pace. Apply immediately.
             </p>
           </ScrollFade>
@@ -99,15 +99,15 @@ export default function AIEthicsCoursePage() {
           <div className="space-y-4">
             {modules.map((m, i) => (
               <ScrollFade key={m.num} delay={i * 75}>
-                <div className="p-6 border-l-4 border-gold bg-dark-card">
-                  <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-2">
+                <div className="p-6 border-l-4 border-bronze bg-surface">
+                  <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-2">
                     Module {m.num}
                   </p>
-                  <h3 className="font-playfair text-lg text-cream font-medium mb-1">
+                  <h3 className="font-newsreader text-lg text-ink font-medium mb-1">
                     {m.title}
                   </h3>
-                  <p className="text-warm-gray text-xs mb-3">{m.duration}</p>
-                  <p className="text-cream/60 text-sm leading-relaxed">{m.desc}</p>
+                  <p className="text-ink-muted text-xs mb-3">{m.duration}</p>
+                  <p className="text-ink-muted text-sm leading-relaxed">{m.desc}</p>
                 </div>
               </ScrollFade>
             ))}
@@ -116,10 +116,10 @@ export default function AIEthicsCoursePage() {
       </section>
 
       {/* Includes */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-10">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-10">
               Everything You Need to Lead
             </h2>
           </ScrollFade>
@@ -127,10 +127,10 @@ export default function AIEthicsCoursePage() {
             {includes.map((item, i) => (
               <ScrollFade key={item.title} delay={i * 50}>
                 <div className="flex gap-3 items-start">
-                  <span className="text-gold font-bold text-lg flex-shrink-0 mt-0.5">✓</span>
+                  <span className="text-bronze font-bold text-lg flex-shrink-0 mt-0.5">✓</span>
                   <div>
-                    <p className="text-cream font-semibold text-sm mb-1">{item.title}</p>
-                    <p className="text-cream/60 text-sm">{item.desc}</p>
+                    <p className="text-ink font-semibold text-sm mb-1">{item.title}</p>
+                    <p className="text-ink-muted text-sm">{item.desc}</p>
                   </div>
                 </div>
               </ScrollFade>
@@ -140,17 +140,17 @@ export default function AIEthicsCoursePage() {
       </section>
 
       {/* What Makes This Different */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium text-center mb-12">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium text-center mb-12">
               What Makes This Different
             </h2>
           </ScrollFade>
           <div className="grid md:grid-cols-2 gap-8">
             <ScrollFade delay={0}>
-              <div className="p-8 border border-dark-border border-t-2 border-t-warm-gray">
-                <h3 className="font-playfair text-lg text-warm-gray mb-4">Other AI Ethics Courses</h3>
+              <div className="p-8 border border-line border-t-2 border-t-ink-muted">
+                <h3 className="font-newsreader text-lg text-ink-muted mb-4">Other AI Ethics Courses</h3>
                 <ul className="space-y-3">
                   {[
                     "Written by tech ethicists, not pastors",
@@ -158,7 +158,7 @@ export default function AIEthicsCoursePage() {
                     "Don't provide implementation tools",
                     "Ignore incarnation, imago Dei, biblical theology",
                   ].map((item) => (
-                    <li key={item} className="text-cream/50 text-sm pl-6 relative before:content-['–'] before:absolute before:left-0 before:text-warm-gray">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['–'] before:absolute before:left-0 before:text-ink-muted">
                       {item}
                     </li>
                   ))}
@@ -166,8 +166,8 @@ export default function AIEthicsCoursePage() {
               </div>
             </ScrollFade>
             <ScrollFade delay={150}>
-              <div className="p-8 border border-gold/30 border-t-2 border-t-gold">
-                <h3 className="font-playfair text-lg text-gold mb-4">This Course</h3>
+              <div className="p-8 border border-bronze/30 border-t-2 border-t-bronze">
+                <h3 className="font-newsreader text-lg text-bronze mb-4">This Course</h3>
                 <ul className="space-y-3">
                   {[
                     "Written by a pastor, for pastors",
@@ -175,7 +175,7 @@ export default function AIEthicsCoursePage() {
                     "Includes ready-to-use policy templates",
                     "Practical, pastoral, and implementable",
                   ].map((item) => (
-                    <li key={item} className="text-cream/70 text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold">
                       {item}
                     </li>
                   ))}
@@ -184,24 +184,24 @@ export default function AIEthicsCoursePage() {
             </ScrollFade>
           </div>
           <ScrollFade delay={300}>
-            <p className="text-center text-cream/70 mt-10">
-              <strong className="text-cream">You don&apos;t need another tech course. You need a pastoral leadership course. This is it.</strong>
+            <p className="text-center text-ink-muted mt-10">
+              <strong className="text-ink">You don&apos;t need another tech course. You need a pastoral leadership course. This is it.</strong>
             </p>
           </ScrollFade>
         </div>
       </section>
 
       {/* About Instructor */}
-      <section className="py-16 md:py-20 bg-dark text-center">
+      <section className="py-16 md:py-20 bg-paper text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl text-cream font-medium mb-6">
+            <h2 className="font-newsreader text-2xl text-ink font-medium mb-6">
               About the Instructor
             </h2>
-            <p className="text-cream/70 leading-relaxed mb-4">
-              <strong className="text-cream">Mark Ross Junkans</strong> is an ordained LCMS pastor, author of <em>The Return of Mystery: Faith in an Age of Machines</em>, and a former bivocational pastor with experience in missionary work, technology, and international business.
+            <p className="text-ink-muted leading-relaxed mb-4">
+              <strong className="text-ink">Mark Ross Junkans</strong> is an ordained LCMS pastor, author of <em>The Return of Mystery: Faith in an Age of Machines</em>, and a former bivocational pastor with experience in missionary work, technology, and international business.
             </p>
-            <p className="text-cream/70 leading-relaxed">
+            <p className="text-ink-muted leading-relaxed">
               Mark codes. He&apos;s built AI tools. He&apos;s also done hospital visits, preached funerals, and led Bible studies in cross-cultural contexts. This course comes from someone who understands both the technology and the pastoral calling.
             </p>
           </ScrollFade>
@@ -209,22 +209,22 @@ export default function AIEthicsCoursePage() {
       </section>
 
       {/* Pricing */}
-      <section id="pricing" className="py-16 md:py-24 bg-dark-deeper">
+      <section id="pricing" className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               Choose Your Option
             </h2>
-            <p className="text-warm-gray mb-4">30-day money-back guarantee on both tiers.</p>
-            <p className="text-gold text-sm font-semibold tracking-widest uppercase mb-12">Coming Soon</p>
+            <p className="text-ink-muted mb-4">30-day money-back guarantee on both tiers.</p>
+            <p className="text-bronze text-sm font-semibold tracking-widest uppercase mb-12">Coming Soon</p>
           </ScrollFade>
 
           <div className="grid sm:grid-cols-2 gap-8 max-w-2xl mx-auto">
             <ScrollFade delay={0}>
-              <div className="border border-dark-border p-8 text-center opacity-60">
-                <h3 className="font-playfair text-xl text-cream mb-4">Basic</h3>
-                <p className="font-playfair text-5xl font-semibold text-cream mb-2">$97</p>
-                <p className="text-warm-gray text-sm mb-8">one-time, lifetime access</p>
+              <div className="border border-line p-8 text-center opacity-60">
+                <h3 className="font-newsreader text-xl text-ink mb-4">Basic</h3>
+                <p className="font-newsreader text-5xl font-semibold text-ink mb-2">$97</p>
+                <p className="text-ink-muted text-sm mb-8">one-time, lifetime access</p>
                 <ul className="space-y-3 text-left mb-8">
                   {[
                     "All 5 video modules (95 min)",
@@ -233,25 +233,25 @@ export default function AIEthicsCoursePage() {
                     "Personal AI Policy Template",
                     "Lifetime access",
                   ].map((item) => (
-                    <li key={item} className="text-cream/60 text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold">
                       {item}
                     </li>
                   ))}
                 </ul>
-                <span className="block w-full text-center px-6 py-3 bg-dark-border text-cream/40 font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
+                <span className="block w-full text-center px-6 py-3 bg-line text-ink-muted font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
                   Coming Soon
                 </span>
               </div>
             </ScrollFade>
 
             <ScrollFade delay={150}>
-              <div className="border border-dark-border p-8 text-center relative opacity-60">
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-gold text-dark-deeper text-[10px] font-bold tracking-widest uppercase">
+              <div className="border border-line p-8 text-center relative opacity-60">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-navy text-paper text-[10px] font-bold tracking-widest uppercase">
                   Recommended
                 </span>
-                <h3 className="font-playfair text-xl text-cream mb-4">Complete</h3>
-                <p className="font-playfair text-5xl font-semibold text-cream mb-2">$197</p>
-                <p className="text-warm-gray text-sm mb-8">one-time, lifetime access</p>
+                <h3 className="font-newsreader text-xl text-ink mb-4">Complete</h3>
+                <p className="font-newsreader text-5xl font-semibold text-ink mb-2">$197</p>
+                <p className="text-ink-muted text-sm mb-8">one-time, lifetime access</p>
                 <ul className="space-y-3 text-left mb-8">
                   {[
                     "Everything in Basic",
@@ -262,12 +262,12 @@ export default function AIEthicsCoursePage() {
                     "Quarterly live Q&A calls (first year)",
                     "Lifetime updates",
                   ].map((item) => (
-                    <li key={item} className="text-cream/60 text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold">
                       {item}
                     </li>
                   ))}
                 </ul>
-                <span className="block w-full text-center px-6 py-3 bg-dark-border text-cream/40 font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
+                <span className="block w-full text-center px-6 py-3 bg-line text-ink-muted font-semibold text-xs tracking-[0.1em] uppercase cursor-not-allowed">
                   Coming Soon
                 </span>
               </div>
@@ -280,16 +280,16 @@ export default function AIEthicsCoursePage() {
       <FAQSection />
 
       {/* Guarantee */}
-      <section className="py-16 md:py-20 bg-dark-deeper text-center">
+      <section className="py-16 md:py-20 bg-paper-deep text-center">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-6">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-6">
               30-Day Money-Back Guarantee
             </h2>
-            <p className="text-cream/70 leading-relaxed mb-4">
+            <p className="text-ink-muted leading-relaxed mb-4">
               Take the course. Use the templates. Try the framework. If you don&apos;t feel more equipped to lead your church through AI, email me within 30 days. Full refund.
             </p>
-            <p className="text-cream/70 leading-relaxed">
+            <p className="text-ink-muted leading-relaxed">
               I&apos;m a pastor. I get it. This has to work, or it&apos;s not worth your time or money.
             </p>
           </ScrollFade>
@@ -297,19 +297,19 @@ export default function AIEthicsCoursePage() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-16 md:py-20 bg-dark border-t border-dark-border">
+      <section className="py-16 md:py-20 bg-paper border-t border-line">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               Your Congregation Needs You to Lead on This
             </h2>
-            <p className="text-cream/70 mb-8">
+            <p className="text-ink-muted mb-8">
               5 modules. 95 minutes. A complete framework for faithful AI leadership.
             </p>
-            <span className="inline-block px-8 py-4 bg-dark-border text-cream/40 font-semibold text-xs tracking-[0.12em] uppercase cursor-not-allowed">
+            <span className="inline-block px-8 py-4 bg-line text-ink-muted font-semibold text-xs tracking-[0.12em] uppercase cursor-not-allowed">
               Coming Soon
             </span>
-            <p className="text-warm-gray/50 text-sm mt-6">
+            <p className="text-ink-muted text-sm mt-6">
               Questions? Email mjunkans71@gmail.com
             </p>
           </ScrollFade>

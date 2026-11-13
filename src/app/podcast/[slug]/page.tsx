@@ -149,14 +149,14 @@ export default async function EpisodePage({ params }: PageProps) {
   return (
     <>
       {/* Episode Header */}
-      <section className="py-14 md:py-20 bg-dark-deeper">
+      <section className="py-14 md:py-20 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             {/* Breadcrumb */}
             <div className="mb-6">
               <Link
                 href="/podcast"
-                className="text-gold/70 hover:text-gold text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
+                className="text-bronze hover:text-bronze text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
               >
                 ← All Episodes
               </Link>
@@ -165,27 +165,27 @@ export default async function EpisodePage({ params }: PageProps) {
             {/* Meta badges */}
             <div className="flex flex-wrap items-center gap-3 mb-4">
               {episode.day > 0 && episode.season > 0 && (
-                <span className="px-3 py-1 bg-gold/10 text-gold text-xs font-semibold tracking-[0.1em] uppercase border border-gold/20">
+                <span className="px-3 py-1 bg-bronze/10 text-bronze text-xs font-semibold tracking-[0.1em] uppercase border border-bronze/20">
                   Season {episode.season} · Episode {episode.day}
                 </span>
               )}
-              <span className="text-warm-gray/50 text-xs">
+              <span className="text-ink-muted text-xs">
                 {formatDate(episode.date)}
               </span>
-              <span className="text-warm-gray/30">·</span>
-              <span className="text-warm-gray/50 text-xs">
+              <span className="text-ink-muted">·</span>
+              <span className="text-ink-muted text-xs">
                 {episode.duration}
               </span>
             </div>
 
             {/* Title */}
-            <h1 className="font-playfair text-3xl md:text-4xl text-cream font-medium mb-4">
+            <h1 className="font-newsreader text-3xl md:text-4xl text-ink font-medium mb-4">
               {episode.title}
             </h1>
 
             {/* Scripture references */}
             {episode.day > 0 && (
-              <p className="text-gold/70 text-sm mb-6 italic">
+              <p className="text-bronze text-sm mb-6 italic">
                 {[episode.psalmRef, episode.otRef, episode.ntRef]
                   .filter(Boolean)
                   .join(" · ")}
@@ -193,7 +193,7 @@ export default async function EpisodePage({ params }: PageProps) {
             )}
 
             {/* Audio Player */}
-            <div className="border border-dark-border p-4 mb-6">
+            <div className="border border-line p-4 mb-6">
               <PodcastPlayer
                 src={`/podcast/audio/${episode.audioFile}`}
                 title={episode.title}
@@ -201,7 +201,7 @@ export default async function EpisodePage({ params }: PageProps) {
             </div>
 
             {/* Description */}
-            <p className="text-cream/60 leading-relaxed text-sm">
+            <p className="text-ink-muted leading-relaxed text-sm">
               {episode.description}
             </p>
           </ScrollFade>
@@ -211,10 +211,10 @@ export default async function EpisodePage({ params }: PageProps) {
       <div className="gold-line" />
 
       {/* Transcript */}
-      <section className="py-12 md:py-16 bg-dark">
+      <section className="py-12 md:py-16 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-8">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-8">
               Full Transcript
             </h2>
 
@@ -228,7 +228,7 @@ export default async function EpisodePage({ params }: PageProps) {
                     return (
                       <h3
                         key={i}
-                        className="font-playfair text-lg text-cream font-medium mt-8 mb-3"
+                        className="font-newsreader text-lg text-ink font-medium mt-8 mb-3"
                       >
                         {clean}
                       </h3>
@@ -237,7 +237,7 @@ export default async function EpisodePage({ params }: PageProps) {
                   return (
                     <p
                       key={i}
-                      className="text-cream/70 leading-relaxed mb-4 text-[15px]"
+                      className="text-ink-muted leading-relaxed mb-4 text-[15px]"
                     >
                       {para}
                     </p>
@@ -251,19 +251,19 @@ export default async function EpisodePage({ params }: PageProps) {
               <div className="space-y-10">
                 {/* Verses */}
                 <div>
-                  <h3 className="font-playfair text-xl text-cream font-medium mb-5">
+                  <h3 className="font-newsreader text-xl text-ink font-medium mb-5">
                     Scripture Readings
                   </h3>
                   <div className="space-y-5">
                     {content.verses.map((verse, i) => (
                       <blockquote
                         key={i}
-                        className="border-l-2 border-gold/40 pl-5"
+                        className="border-l-2 border-bronze/40 pl-5"
                       >
-                        <p className="text-cream/80 leading-relaxed italic text-[15px] mb-1">
+                        <p className="text-ink/80 leading-relaxed italic text-[15px] mb-1">
                           &ldquo;{verse.text}&rdquo;
                         </p>
-                        <cite className="text-gold/70 text-sm not-italic font-medium">
+                        <cite className="text-bronze text-sm not-italic font-medium">
                           — {verse.ref}
                         </cite>
                       </blockquote>
@@ -273,13 +273,13 @@ export default async function EpisodePage({ params }: PageProps) {
 
                 {/* Reflection */}
                 <div>
-                  <h3 className="font-playfair text-xl text-cream font-medium mb-4">
+                  <h3 className="font-newsreader text-xl text-ink font-medium mb-4">
                     Reflection
                   </h3>
                   {content.reflection.split("\n\n").map((para, i) => (
                     <p
                       key={i}
-                      className="text-cream/70 leading-relaxed mb-4 text-[15px]"
+                      className="text-ink-muted leading-relaxed mb-4 text-[15px]"
                     >
                       {para}
                     </p>
@@ -288,20 +288,20 @@ export default async function EpisodePage({ params }: PageProps) {
 
                 {/* Prayer */}
                 <div>
-                  <h3 className="font-playfair text-xl text-cream font-medium mb-4">
+                  <h3 className="font-newsreader text-xl text-ink font-medium mb-4">
                     Prayer
                   </h3>
-                  <p className="text-cream/70 leading-relaxed italic text-[15px]">
+                  <p className="text-ink-muted leading-relaxed italic text-[15px]">
                     {content.prayer}
                   </p>
                 </div>
 
                 {/* Application */}
                 <div>
-                  <h3 className="font-playfair text-xl text-cream font-medium mb-4">
+                  <h3 className="font-newsreader text-xl text-ink font-medium mb-4">
                     Application
                   </h3>
-                  <p className="text-cream/70 leading-relaxed text-[15px]">
+                  <p className="text-ink-muted leading-relaxed text-[15px]">
                     {content.application}
                   </p>
                 </div>
@@ -310,7 +310,7 @@ export default async function EpisodePage({ params }: PageProps) {
 
             {/* Fallback if no transcript found */}
             {!isWelcome && !content && (
-              <p className="text-cream/50 italic">
+              <p className="text-ink-muted italic">
                 Transcript not yet available for this episode.
               </p>
             )}
@@ -321,13 +321,13 @@ export default async function EpisodePage({ params }: PageProps) {
       <div className="gold-line" />
 
       {/* Prev/Next Navigation */}
-      <section className="py-8 bg-dark-deeper">
+      <section className="py-8 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="flex justify-between items-center">
             {prev ? (
               <Link
                 href={`/podcast/${prev.slug}`}
-                className="text-cream/60 hover:text-gold text-sm transition-colors"
+                className="text-ink-muted hover:text-bronze text-sm transition-colors"
               >
                 ← {prev.title}
               </Link>
@@ -337,7 +337,7 @@ export default async function EpisodePage({ params }: PageProps) {
             {next ? (
               <Link
                 href={`/podcast/${next.slug}`}
-                className="text-cream/60 hover:text-gold text-sm transition-colors text-right"
+                className="text-ink-muted hover:text-bronze text-sm transition-colors text-right"
               >
                 {next.title} →
               </Link>
@@ -351,17 +351,17 @@ export default async function EpisodePage({ params }: PageProps) {
       <div className="gold-line" />
 
       {/* Subscribe + Books */}
-      <section className="py-12 md:py-16 bg-dark">
+      <section className="py-12 md:py-16 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl text-cream font-medium mb-6">
+            <h2 className="font-newsreader text-2xl text-ink font-medium mb-6">
               Subscribe to 3 Verses a Day
             </h2>
 
             <div className="flex flex-wrap justify-center items-center gap-4 mb-8">
               <a
                 href="https://markrossjunkans.com/podcast/feed.xml"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 <svg
                   className="w-4 h-4"
@@ -376,7 +376,7 @@ export default async function EpisodePage({ params }: PageProps) {
                 href="https://podcasts.apple.com/us/podcast/3-verses-a-day/id1887331118"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 Apple Podcasts
               </a>
@@ -384,13 +384,13 @@ export default async function EpisodePage({ params }: PageProps) {
                 href="https://open.spotify.com/show/6tHwx7sBIwyrlFmhqDliti"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 Spotify
               </a>
             </div>
 
-            <h3 className="font-playfair text-lg text-cream font-medium mb-4">
+            <h3 className="font-newsreader text-lg text-ink font-medium mb-4">
               Get the Devotional Books
             </h3>
 
@@ -399,7 +399,7 @@ export default async function EpisodePage({ params }: PageProps) {
                 href={podcastMeta.amazonVol1}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold/10 border border-gold/30 text-gold hover:bg-gold/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-bronze/10 border border-bronze/30 text-bronze hover:bg-bronze/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
               >
                 📖 Volume 1: A 30-Day Devotional
               </a>
@@ -407,7 +407,7 @@ export default async function EpisodePage({ params }: PageProps) {
                 href={podcastMeta.amazonVol2}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold/10 border border-gold/30 text-gold hover:bg-gold/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-bronze/10 border border-bronze/30 text-bronze hover:bg-bronze/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
               >
                 📖 Volume 2: Trust in God
               </a>

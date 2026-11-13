@@ -85,7 +85,7 @@ export default function PodcastPlayer({ src, title }: PodcastPlayerProps) {
       {/* Play/Pause Button */}
       <button
         onClick={togglePlay}
-        className="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-full border border-gold/40 text-gold hover:bg-gold/10 transition-colors"
+        className="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-full border border-bronze/40 text-bronze hover:bg-bronze/10 transition-colors"
         aria-label={isPlaying ? `Pause ${title}` : `Play ${title}`}
       >
         {isPlaying ? (
@@ -102,12 +102,12 @@ export default function PodcastPlayer({ src, title }: PodcastPlayerProps) {
 
       {/* Progress Bar */}
       <div className="flex-1 flex items-center gap-3">
-        <span className="text-warm-gray/50 text-xs font-mono w-10 text-right flex-shrink-0">
+        <span className="text-ink-muted text-xs font-mono w-10 text-right flex-shrink-0">
           {formatTime(currentTime)}
         </span>
         <div
           ref={progressRef}
-          className="flex-1 h-1.5 bg-dark-border rounded-full cursor-pointer group relative"
+          className="flex-1 h-1.5 bg-line rounded-full cursor-pointer group relative"
           onClick={handleProgressClick}
           role="slider"
           aria-label="Audio progress"
@@ -117,13 +117,13 @@ export default function PodcastPlayer({ src, title }: PodcastPlayerProps) {
           tabIndex={0}
         >
           <div
-            className="h-full bg-gold rounded-full transition-all duration-100 relative"
+            className="h-full bg-navy rounded-full transition-all duration-100 relative"
             style={{ width: `${progress}%` }}
           >
-            <div className="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-gold rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
+            <div className="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-navy rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
           </div>
         </div>
-        <span className="text-warm-gray/50 text-xs font-mono w-10 flex-shrink-0">
+        <span className="text-ink-muted text-xs font-mono w-10 flex-shrink-0">
           {isLoaded ? formatTime(duration) : "—:——"}
         </span>
       </div>

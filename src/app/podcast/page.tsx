@@ -85,7 +85,7 @@ export default function PodcastPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-14 md:py-20 bg-dark-deeper">
+      <section className="py-14 md:py-20 bg-paper-deep">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
@@ -94,19 +94,19 @@ export default function PodcastPage() {
                 <img
                   src={podcastMeta.coverImage}
                   alt="3 Verses a Day Podcast Cover"
-                  className="w-full h-auto rounded-lg shadow-2xl shadow-black/40 border border-dark-border"
+                  className="w-full h-auto rounded-lg shadow-2xl shadow-ink/20 border border-line"
                 />
               </div>
 
               {/* Text Content */}
               <div className="text-center md:text-left">
-                <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+                <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
                   Podcast
                 </p>
-                <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium mb-6">
+                <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium mb-6">
                   3 Verses a Day
                 </h1>
-                <p className="text-cream/60 text-lg leading-relaxed mb-6">
+                <p className="text-ink-muted text-lg leading-relaxed mb-6">
                   A daily Christian devotional podcast. Three Bible verses. One
                   reflection. A prayer for your day. Each 5-minute episode draws
                   from the devotional book series by Mark Ross Junkans — one
@@ -118,7 +118,7 @@ export default function PodcastPage() {
                     href={podcastMeta.amazonVol1}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold/10 border border-gold/30 text-gold hover:bg-gold/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-bronze/10 border border-bronze/30 text-bronze hover:bg-bronze/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
                   >
                     📖 Get Volume 1 on Amazon
                   </a>
@@ -126,7 +126,7 @@ export default function PodcastPage() {
                     href={podcastMeta.amazonVol2}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold/10 border border-gold/30 text-gold hover:bg-gold/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-bronze/10 border border-bronze/30 text-bronze hover:bg-bronze/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
                   >
                     📖 Get Volume 2 on Amazon
                   </a>
@@ -140,16 +140,16 @@ export default function PodcastPage() {
       <div className="gold-line" />
 
       {/* Subscribe Links */}
-      <section className="py-8 bg-dark">
+      <section className="py-8 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6">
-              <span className="text-cream/40 text-xs font-semibold tracking-[0.1em] uppercase">
+              <span className="text-ink-muted text-xs font-semibold tracking-[0.1em] uppercase">
                 Subscribe
               </span>
               <a
                 href="https://markrossjunkans.com/podcast/feed.xml"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 <svg
                   className="w-4 h-4"
@@ -164,7 +164,7 @@ export default function PodcastPage() {
                 href="https://podcasts.apple.com/us/podcast/3-verses-a-day/id1887331118"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 Apple Podcasts
               </a>
@@ -172,7 +172,7 @@ export default function PodcastPage() {
                 href="https://open.spotify.com/show/6tHwx7sBIwyrlFmhqDliti"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 border border-dark-border text-cream/60 hover:border-gold hover:text-gold text-xs font-medium tracking-[0.08em] uppercase transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-line text-ink-muted hover:border-bronze hover:text-bronze text-xs font-medium tracking-[0.08em] uppercase transition-colors"
               >
                 Spotify
               </a>
@@ -182,33 +182,33 @@ export default function PodcastPage() {
       </section>
 
       {/* Episodes */}
-      <section className="py-12 md:py-16 bg-dark-deeper">
+      <section className="py-12 md:py-16 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="space-y-6">
             {episodes.map((episode, i) => (
               <ScrollFade key={episode.slug} delay={i * 80}>
-                <article className="border border-dark-border hover:border-gold/30 transition-colors p-6 md:p-8">
+                <article className="border border-line hover:border-bronze/30 transition-colors p-6 md:p-8">
                   {/* Episode header */}
                   <div className="flex flex-wrap items-center gap-3 mb-3">
                     {episode.day > 0 && episode.season > 0 && (
-                      <span className="px-3 py-1 bg-gold/10 text-gold text-xs font-semibold tracking-[0.1em] uppercase border border-gold/20">
+                      <span className="px-3 py-1 bg-bronze/10 text-bronze text-xs font-semibold tracking-[0.1em] uppercase border border-bronze/20">
                         Season {episode.season}
                       </span>
                     )}
-                    <span className="text-warm-gray/50 text-xs">
+                    <span className="text-ink-muted text-xs">
                       {formatDate(episode.date)}
                     </span>
-                    <span className="text-warm-gray/30">·</span>
-                    <span className="text-warm-gray/50 text-xs">
+                    <span className="text-ink-muted">·</span>
+                    <span className="text-ink-muted text-xs">
                       {episode.duration}
                     </span>
                   </div>
 
                   {/* Title — link to episode page */}
-                  <h2 className="font-playfair text-xl md:text-2xl text-cream font-medium mb-2">
+                  <h2 className="font-newsreader text-xl md:text-2xl text-ink font-medium mb-2">
                     <Link
                       href={`/podcast/${episode.slug}`}
-                      className="hover:text-gold transition-colors"
+                      className="hover:text-bronze transition-colors"
                     >
                       {episode.title}
                     </Link>
@@ -216,7 +216,7 @@ export default function PodcastPage() {
 
                   {/* Scripture references */}
                   {episode.day > 0 && (
-                    <p className="text-gold/70 text-sm mb-3 italic">
+                    <p className="text-bronze text-sm mb-3 italic">
                       {[episode.psalmRef, episode.otRef, episode.ntRef]
                         .filter(Boolean)
                         .join(" · ")}
@@ -224,7 +224,7 @@ export default function PodcastPage() {
                   )}
 
                   {/* Description (truncated for listing) */}
-                  <p className="text-cream/50 text-sm leading-relaxed mb-3">
+                  <p className="text-ink-muted text-sm leading-relaxed mb-3">
                     {episode.description.length > 250
                       ? episode.description.slice(0, 247) + "..."
                       : episode.description}
@@ -233,7 +233,7 @@ export default function PodcastPage() {
                   {/* Read full transcript link */}
                   <Link
                     href={`/podcast/${episode.slug}`}
-                    className="text-gold/70 hover:text-gold text-xs font-semibold tracking-[0.08em] uppercase transition-colors mb-5 inline-block"
+                    className="text-bronze hover:text-bronze text-xs font-semibold tracking-[0.08em] uppercase transition-colors mb-5 inline-block"
                   >
                     Read Full Transcript →
                   </Link>
@@ -251,26 +251,26 @@ export default function PodcastPage() {
       </section>
 
       {/* About the Podcast */}
-      <section className="py-12 md:py-16 bg-dark">
+      <section className="py-12 md:py-16 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-6">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-6">
               About This Podcast
             </h2>
-            <p className="text-cream/60 leading-relaxed max-w-2xl mx-auto mb-4">
+            <p className="text-ink-muted leading-relaxed max-w-2xl mx-auto mb-4">
               3 Verses a Day is a daily Christian devotional podcast and the
               audio companion to the devotional book series by Mark Ross Junkans.
               Each episode reads three Bible verses — one Psalm, one from the Old
               Testament, and one from the New Testament — followed by a short
               reflection, a prayer, and a practical application for your day.
             </p>
-            <p className="text-cream/60 leading-relaxed max-w-2xl mx-auto mb-6">
+            <p className="text-ink-muted leading-relaxed max-w-2xl mx-auto mb-6">
               Season 1 follows{" "}
-              <em className="text-cream/80">
+              <em className="text-ink/80">
                 3 Verses a Day: A 30-Day Devotional
               </em>
               . Season 2 follows{" "}
-              <em className="text-cream/80">
+              <em className="text-ink/80">
                 3 Verses a Day: Trust in God
               </em>
               . Five minutes of morning devotional. Three Scripture readings. One
@@ -283,7 +283,7 @@ export default function PodcastPage() {
                 href={podcastMeta.amazonVol1}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 border border-gold/40 text-gold hover:bg-gold/10 text-sm font-medium tracking-[0.05em] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 border border-bronze/40 text-bronze hover:bg-bronze/10 text-sm font-medium tracking-[0.05em] transition-colors"
               >
                 Volume 1: A 30-Day Devotional →
               </a>
@@ -291,13 +291,13 @@ export default function PodcastPage() {
                 href={podcastMeta.amazonVol2}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 border border-gold/40 text-gold hover:bg-gold/10 text-sm font-medium tracking-[0.05em] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 border border-bronze/40 text-bronze hover:bg-bronze/10 text-sm font-medium tracking-[0.05em] transition-colors"
               >
                 Volume 2: Trust in God →
               </a>
             </div>
 
-            <p className="text-cream/40 text-sm italic mt-8">
+            <p className="text-ink-muted text-sm italic mt-8">
               &ldquo;Your word is a lamp to my feet and a light to my
               path.&rdquo; &mdash; Psalm 119:105
             </p>

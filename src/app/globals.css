@@ -8,25 +8,25 @@
   }
   
   body {
-    @apply bg-dark text-cream font-inter;
+    @apply bg-paper text-ink font-inter;
   }
 
   ::selection {
-    @apply bg-gold/30 text-cream;
+    @apply bg-bronze/20 text-ink;
   }
 }
 
 @layer components {
   .gold-line {
-    @apply h-[2px] bg-gradient-to-r from-transparent via-gold to-transparent;
+    @apply h-px bg-ink/15;
   }
 
   .section-heading {
-    @apply font-playfair text-3xl md:text-4xl font-medium text-cream mb-4;
+    @apply font-newsreader text-3xl md:text-[42px] md:leading-[1.15] font-normal text-ink mb-4;
   }
 
   .section-subheading {
-    @apply text-warm-gray text-lg md:text-xl max-w-2xl;
+    @apply text-ink-muted text-lg md:text-xl max-w-2xl;
   }
 }
 

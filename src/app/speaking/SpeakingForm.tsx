@@ -60,7 +60,7 @@ export default function SpeakingForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="name" className="block text-sm font-medium text-ink/80 mb-2">
             Your Name
           </label>
           <input
@@ -68,11 +68,11 @@ export default function SpeakingForm() {
             id="name"
             name="name"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="email" className="block text-sm font-medium text-ink/80 mb-2">
             Email
           </label>
           <input
@@ -80,13 +80,13 @@ export default function SpeakingForm() {
             id="email"
             name="email"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
       </div>
 
       <div>
-        <label htmlFor="organization" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="organization" className="block text-sm font-medium text-ink/80 mb-2">
           Organization / Church / Podcast Name
         </label>
         <input
@@ -94,20 +94,20 @@ export default function SpeakingForm() {
           id="organization"
           name="organization"
           required
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
         />
       </div>
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="type" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="type" className="block text-sm font-medium text-ink/80 mb-2">
             Type of Request
           </label>
           <select
             id="type"
             name="type"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
           >
             <option value="">Select type...</option>
             <option value="podcast">Podcast Interview</option>
@@ -119,7 +119,7 @@ export default function SpeakingForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="date" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="date" className="block text-sm font-medium text-ink/80 mb-2">
             Proposed Date
           </label>
           <input
@@ -127,20 +127,20 @@ export default function SpeakingForm() {
             id="date"
             name="date"
             placeholder="e.g., March 2026 or flexible"
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
       </div>
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="audience" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="audience" className="block text-sm font-medium text-ink/80 mb-2">
             Expected Audience Size
           </label>
           <select
             id="audience"
             name="audience"
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
           >
             <option value="">Select size...</option>
             <option value="under-50">Under 50</option>
@@ -152,13 +152,13 @@ export default function SpeakingForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="format" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="format" className="block text-sm font-medium text-ink/80 mb-2">
             Format
           </label>
           <select
             id="format"
             name="format"
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
           >
             <option value="">Select format...</option>
             <option value="in-person">In-person</option>
@@ -170,7 +170,7 @@ export default function SpeakingForm() {
       </div>
 
       <div>
-        <label htmlFor="details" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="details" className="block text-sm font-medium text-ink/80 mb-2">
           Tell us about your event or show
         </label>
         <textarea
@@ -178,20 +178,20 @@ export default function SpeakingForm() {
           name="details"
           rows={5}
           placeholder="Share details about your audience, topics of interest, and any other relevant information..."
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors resize-vertical"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors resize-vertical"
         />
       </div>
 
       <button
         type="submit"
         disabled={status === "loading"}
-        className="w-full px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
+        className="w-full px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
       >
         {status === "loading" ? "Submitting..." : "Submit Request"}
       </button>
 
       {status !== "idle" && status !== "loading" && (
-        <p className={`text-sm text-center ${status === "success" ? "text-green-400" : "text-red-400"}`}>
+        <p className={`text-sm text-center ${status === "success" ? "text-green-800" : "text-red-700"}`}>
           {message}
         </p>
       )}

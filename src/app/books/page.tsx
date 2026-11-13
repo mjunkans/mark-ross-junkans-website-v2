@@ -34,13 +34,13 @@ export default function BooksPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-14 md:py-20 bg-dark-deeper text-center">
+      <section className="py-14 md:py-20 bg-paper-deep text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-4">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-4">
               Published Work
             </p>
-            <h1 className="font-playfair text-4xl md:text-5xl text-cream font-medium">
+            <h1 className="font-newsreader text-4xl md:text-5xl text-ink font-medium">
               Books
             </h1>
           </ScrollFade>
@@ -53,7 +53,7 @@ export default function BooksPage() {
       {books.map((book, i) => (
         <section
           key={book.title}
-          className={`py-16 md:py-24 ${i % 2 === 0 ? "bg-dark" : "bg-dark-deeper"}`}
+          className={`py-16 md:py-24 ${i % 2 === 0 ? "bg-paper" : "bg-paper-deep"}`}
         >
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <ScrollFade>
@@ -70,7 +70,7 @@ export default function BooksPage() {
                     rel="noopener noreferrer"
                     className="block"
                   >
-                    <div className="relative w-[220px] h-[330px] md:w-[260px] md:h-[390px] shadow-xl shadow-black/50 hover:-translate-y-1 transition-transform duration-300">
+                    <div className="relative w-[220px] h-[330px] md:w-[260px] md:h-[390px] shadow-xl shadow-ink/25 hover:-translate-y-1 transition-transform duration-300">
                       <Image
                         src={book.coverImage}
                         alt={`${book.title}, book by Mark Ross Junkans`}
@@ -85,17 +85,17 @@ export default function BooksPage() {
 
                 {/* Details */}
                 <div className="flex-1 text-center md:text-left">
-                  <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+                  <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
                     {book.title}
                   </h2>
 
                   {book.isbn && (
-                    <p className="text-warm-gray text-sm mb-4 font-playfair italic">
+                    <p className="text-ink-muted text-sm mb-4 font-newsreader italic">
                       ISBN: {book.isbn}
                     </p>
                   )}
 
-                  <p className="text-cream/70 leading-relaxed mb-8 max-w-lg">
+                  <p className="text-ink-muted leading-relaxed mb-8 max-w-lg">
                     {book.description}
                   </p>
 
@@ -108,7 +108,7 @@ export default function BooksPage() {
                           href={link.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                          className="px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                         >
                           {link.label}
                         </a>
@@ -118,7 +118,7 @@ export default function BooksPage() {
                         href={book.buyLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                        className="px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                       >
                         {book.buyLabel || "Get the Book"}
                       </a>
@@ -127,7 +127,7 @@ export default function BooksPage() {
                     {book.isbn && (
                       <a
                         href="/contact"
-                        className="px-6 py-3 border border-cream/30 text-cream/70 hover:border-gold hover:text-gold font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                        className="px-6 py-3 border border-ink/30 text-ink-muted hover:border-bronze hover:text-bronze font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                       >
                         Bulk Orders
                       </a>
@@ -135,7 +135,7 @@ export default function BooksPage() {
                   </div>
 
                   {book.isbn && (
-                    <p className="text-cream/40 text-sm mt-4 font-playfair italic">
+                    <p className="text-ink-muted text-sm mt-4 font-newsreader italic">
                       Also available at your favorite bookstore
                     </p>
                   )}
@@ -147,32 +147,32 @@ export default function BooksPage() {
       ))}
 
       {/* FAQ Section */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
             <h2 className="section-heading text-center mb-12">Frequently Asked Questions</h2>
           </ScrollFade>
           <div className="space-y-6">
             <ScrollFade delay={0}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">What is The Return of Mystery about?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">What is The Return of Mystery about?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   <em>The Return of Mystery: Faith In An Age of Machines</em> examines what happens to faith when AI can write sermons, teach children, and create art indistinguishable from human work. It argues that the rise of AI is actually an invitation back to wonder, awe, and the irreducibly human dimensions of faith that machines cannot replicate. It&apos;s a book for anyone wrestling with what it means to believe in God in an age of artificial intelligence.
                 </p>
               </div>
             </ScrollFade>
             <ScrollFade delay={100}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">What is the 3 Verses a Day devotional?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">What is the 3 Verses a Day devotional?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   The <em>3 Verses a Day</em> series is a daily devotional built on the historic lectionary tradition: one verse from the Old Testament, one from the Psalms, one from the Gospels. All three share the same theme. It&apos;s small enough to do every day and focused enough to actually stick. The first volume walks you through 30 days of themed readings. <em>Trust in God</em> focuses on what scripture says about trusting God when life doesn&apos;t make sense.
                 </p>
               </div>
             </ScrollFade>
             <ScrollFade delay={200}>
-              <div className="border border-dark-border p-6">
-                <h3 className="font-playfair text-lg text-gold mb-3">Can I order books in bulk for my church?</h3>
-                <p className="text-cream/70 leading-relaxed">
+              <div className="border border-line p-6">
+                <h3 className="font-newsreader text-lg text-bronze mb-3">Can I order books in bulk for my church?</h3>
+                <p className="text-ink-muted leading-relaxed">
                   Yes! Church bulk book orders are available for all titles with group discounts. Whether you want copies for a small group study, a church-wide reading program, or an event, reach out through the contact page for pricing and details.
                 </p>
               </div>
@@ -183,7 +183,7 @@ export default function BooksPage() {
 
       <NewsletterSignup
         heading="Get notified about new releases"
-        className="bg-dark"
+        className="bg-paper"
       />
 
       {/* JSON-LD for books */}

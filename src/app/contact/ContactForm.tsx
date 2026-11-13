@@ -61,7 +61,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="name" className="block text-sm font-medium text-ink/80 mb-2">
             Your Name
           </label>
           <input
@@ -69,11 +69,11 @@ export default function ContactForm() {
             id="name"
             name="name"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-cream/80 mb-2">
+          <label htmlFor="email" className="block text-sm font-medium text-ink/80 mb-2">
             Email
           </label>
           <input
@@ -81,19 +81,19 @@ export default function ContactForm() {
             id="email"
             name="email"
             required
-            className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors"
+            className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors"
           />
         </div>
       </div>
 
       <div>
-        <label htmlFor="subject" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="subject" className="block text-sm font-medium text-ink/80 mb-2">
           Subject
         </label>
         <select
           id="subject"
           name="subject"
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream focus:border-gold focus:outline-none transition-colors"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink focus:border-bronze focus:outline-none transition-colors"
         >
           <option value="general">General question</option>
           <option value="book_feedback">Book feedback or review</option>
@@ -105,7 +105,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-medium text-cream/80 mb-2">
+        <label htmlFor="message" className="block text-sm font-medium text-ink/80 mb-2">
           Message
         </label>
         <textarea
@@ -114,20 +114,20 @@ export default function ContactForm() {
           rows={6}
           placeholder="What would you like to talk about?"
           required
-          className="w-full px-4 py-3 bg-dark-card border border-dark-border text-cream placeholder:text-warm-gray/50 focus:border-gold focus:outline-none transition-colors resize-vertical"
+          className="w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-ink-muted/70 focus:border-bronze focus:outline-none transition-colors resize-vertical"
         />
       </div>
 
       <button
         type="submit"
         disabled={status === "loading"}
-        className="w-full px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
+        className="w-full px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors disabled:opacity-50"
       >
         {status === "loading" ? "Sending..." : "Send Message"}
       </button>
 
       {status !== "idle" && status !== "loading" && (
-        <p className={`text-sm text-center ${status === "success" ? "text-green-400" : "text-red-400"}`}>
+        <p className={`text-sm text-center ${status === "success" ? "text-green-800" : "text-red-700"}`}>
           {message}
         </p>
       )}

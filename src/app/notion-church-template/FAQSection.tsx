@@ -46,10 +46,10 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-16 md:py-24 bg-dark-deeper">
+    <section className="py-16 md:py-24 bg-paper-deep">
       <div className="max-w-3xl mx-auto px-4 sm:px-6">
         <ScrollFade>
-          <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium text-center mb-12">
+          <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium text-center mb-12">
             Frequently Asked Questions
           </h2>
         </ScrollFade>
@@ -57,20 +57,20 @@ export default function FAQSection() {
         <div className="space-y-0">
           {faqs.map((faq, i) => (
             <ScrollFade key={i} delay={i * 50}>
-              <div className="border-b border-dark-border">
+              <div className="border-b border-line">
                 <button
                   onClick={() => setOpenIndex(openIndex === i ? null : i)}
                   className="w-full flex justify-between items-center py-5 text-left"
                 >
-                  <span className="text-cream font-semibold text-sm pr-8">
+                  <span className="text-ink font-semibold text-sm pr-8">
                     {faq.q}
                   </span>
-                  <span className="text-gold text-xl flex-shrink-0">
+                  <span className="text-bronze text-xl flex-shrink-0">
                     {openIndex === i ? "−" : "+"}
                   </span>
                 </button>
                 {openIndex === i && (
-                  <p className="text-cream/60 text-sm leading-relaxed pb-5">
+                  <p className="text-ink-muted text-sm leading-relaxed pb-5">
                     {faq.a}
                   </p>
                 )}

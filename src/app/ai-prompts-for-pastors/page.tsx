@@ -56,21 +56,21 @@ export default function AIPromptsForPastorsPage() {
       />
 
       {/* Hero */}
-      <section className="py-20 md:py-28 bg-dark-deeper text-center">
+      <section className="py-20 md:py-28 bg-paper-deep text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <p className="text-gold text-xs font-semibold tracking-[0.15em] uppercase mb-6">
+            <p className="text-bronze text-xs font-semibold tracking-[0.15em] uppercase mb-6">
               Digital Download
             </p>
-            <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-cream font-medium mb-6 leading-tight">
+            <h1 className="font-newsreader text-3xl sm:text-4xl md:text-5xl text-ink font-medium mb-6 leading-tight">
               Stop Wasting Hours on Prompts That Don&apos;t Work. Start Getting Ministry Results from AI Today.
             </h1>
-            <p className="text-cream/70 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+            <p className="text-ink-muted text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
               50+ battle-tested prompts designed specifically for pastors. Copy, paste, customize, get results.
             </p>
             <a
               href="#pricing"
-              className="inline-block px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
+              className="inline-block px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
             >
               Get the Prompts
             </a>
@@ -81,13 +81,13 @@ export default function AIPromptsForPastorsPage() {
       <div className="gold-line" />
 
       {/* Problem */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-8">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-8">
               Sound Familiar?
             </h2>
-            <div className="space-y-5 text-cream/70 leading-relaxed">
+            <div className="space-y-5 text-ink-muted leading-relaxed">
               <p>
                 You&apos;ve heard AI can help with ministry tasks. Maybe you&apos;ve tried ChatGPT. You stared at that blank prompt box and typed something vague like &ldquo;help me write a sermon.&rdquo;
               </p>
@@ -98,7 +98,7 @@ export default function AIPromptsForPastorsPage() {
                 So you spent 30 minutes rewriting it anyway. Or you gave up entirely.
               </p>
               <p>
-                <strong className="text-cream">Here&apos;s the truth: AI is a powerful tool for pastors. But most pastors are using it wrong.</strong>
+                <strong className="text-ink">Here&apos;s the truth: AI is a powerful tool for pastors. But most pastors are using it wrong.</strong>
               </p>
               <p>
                 Not because they&apos;re not smart enough. Because nobody&apos;s teaching them how to actually prompt for ministry work.
@@ -107,7 +107,7 @@ export default function AIPromptsForPastorsPage() {
                 I know because I lived it. I was a bivocational pastor in a missionary setting. My time was split between running a business, pastoral care, evangelism, and yes, sermon prep squeezed in between everything else.
               </p>
               <p>
-                <strong className="text-cream">You don&apos;t need another AI theology course. You need prompts that work. Right now. For the tasks you&apos;re doing this week.</strong>
+                <strong className="text-ink">You don&apos;t need another AI theology course. You need prompts that work. Right now. For the tasks you&apos;re doing this week.</strong>
               </p>
             </div>
           </ScrollFade>
@@ -115,14 +115,14 @@ export default function AIPromptsForPastorsPage() {
       </section>
 
       {/* What You Get */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               What You Get
             </h2>
-            <p className="text-cream/70 leading-relaxed mb-10">
-              <strong className="text-cream">AI Prompts for Pastors</strong> is a battle-tested collection of 50+ prompts designed specifically for ministry tasks. No theory. No fluff. Just copy, paste, customize, and get results.
+            <p className="text-ink-muted leading-relaxed mb-10">
+              <strong className="text-ink">AI Prompts for Pastors</strong> is a battle-tested collection of 50+ prompts designed specifically for ministry tasks. No theory. No fluff. Just copy, paste, customize, and get results.
             </p>
           </ScrollFade>
 
@@ -130,10 +130,10 @@ export default function AIPromptsForPastorsPage() {
             {features.map((f, i) => (
               <ScrollFade key={f.title} delay={i * 50}>
                 <div className="flex gap-3 items-start">
-                  <span className="text-gold font-bold text-lg flex-shrink-0 mt-0.5">✓</span>
+                  <span className="text-bronze font-bold text-lg flex-shrink-0 mt-0.5">✓</span>
                   <div>
-                    <p className="text-cream font-semibold text-sm mb-1">{f.title}</p>
-                    <p className="text-cream/60 text-sm">{f.desc}</p>
+                    <p className="text-ink font-semibold text-sm mb-1">{f.title}</p>
+                    <p className="text-ink-muted text-sm">{f.desc}</p>
                   </div>
                 </div>
               </ScrollFade>
@@ -143,24 +143,24 @@ export default function AIPromptsForPastorsPage() {
       </section>
 
       {/* Benefits */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-8">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-8">
               What This Means for Your Ministry
             </h2>
             <ul className="space-y-4 mb-10">
               {benefits.map((b) => (
-                <li key={b} className="flex gap-3 items-start text-cream/70 leading-relaxed">
-                  <span className="text-gold font-bold flex-shrink-0">→</span>
+                <li key={b} className="flex gap-3 items-start text-ink-muted leading-relaxed">
+                  <span className="text-bronze font-bold flex-shrink-0">→</span>
                   {b}
                 </li>
               ))}
             </ul>
-            <p className="text-cream/70 leading-relaxed">
-              <strong className="text-cream">This isn&apos;t about replacing pastoral work.</strong> It&apos;s about spending less time on first drafts and more time with your people.
+            <p className="text-ink-muted leading-relaxed">
+              <strong className="text-ink">This isn&apos;t about replacing pastoral work.</strong> It&apos;s about spending less time on first drafts and more time with your people.
             </p>
-            <p className="text-cream/70 leading-relaxed mt-4">
+            <p className="text-ink-muted leading-relaxed mt-4">
               AI should never take the place of thoughtful preparation and pastoral ministry. But AI can free you to focus on what matters most: caring for people.
             </p>
           </ScrollFade>
@@ -168,22 +168,22 @@ export default function AIPromptsForPastorsPage() {
       </section>
 
       {/* Pricing */}
-      <section id="pricing" className="py-16 md:py-24 bg-dark-deeper">
+      <section id="pricing" className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               Choose Your Option
             </h2>
-            <p className="text-warm-gray mb-12">30-day money-back guarantee on both tiers.</p>
+            <p className="text-ink-muted mb-12">30-day money-back guarantee on both tiers.</p>
           </ScrollFade>
 
           <div className="grid sm:grid-cols-2 gap-8 max-w-2xl mx-auto">
             {/* Essential */}
             <ScrollFade delay={0}>
-              <div className="border border-dark-border p-8 text-center">
-                <h3 className="font-playfair text-xl text-cream mb-4">Essential</h3>
-                <p className="font-playfair text-5xl font-semibold text-cream mb-2">$27</p>
-                <p className="text-warm-gray text-sm mb-8">one-time purchase</p>
+              <div className="border border-line p-8 text-center">
+                <h3 className="font-newsreader text-xl text-ink mb-4">Essential</h3>
+                <p className="font-newsreader text-5xl font-semibold text-ink mb-2">$27</p>
+                <p className="text-ink-muted text-sm mb-8">one-time purchase</p>
                 <ul className="space-y-3 text-left mb-8">
                   {[
                     "50+ battle-tested prompts",
@@ -192,14 +192,14 @@ export default function AIPromptsForPastorsPage() {
                     "Advanced techniques section",
                     "Beautifully formatted PDF",
                   ].map((item) => (
-                    <li key={item} className="text-cream/60 text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold">
                       {item}
                     </li>
                   ))}
                 </ul>
                 <a
                   href="https://mrjbooks.lemonsqueezy.com/checkout/buy/1bf7a95e-2bfb-4c45-b296-824bc39fe5a3?embed=1&enabled=1281540"
-                  className="lemonsqueezy-button block w-full text-center px-6 py-3 border border-gold text-gold hover:bg-gold hover:text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                  className="lemonsqueezy-button block w-full text-center px-6 py-3 border border-bronze text-bronze hover:bg-navy hover:text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                 >
                   Get Essential
                 </a>
@@ -208,13 +208,13 @@ export default function AIPromptsForPastorsPage() {
 
             {/* Complete */}
             <ScrollFade delay={150}>
-              <div className="border-2 border-gold p-8 text-center relative">
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-gold text-dark-deeper text-[10px] font-bold tracking-widest uppercase">
+              <div className="border-2 border-bronze p-8 text-center relative">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-navy text-paper text-[10px] font-bold tracking-widest uppercase">
                   Recommended
                 </span>
-                <h3 className="font-playfair text-xl text-cream mb-4">Complete</h3>
-                <p className="font-playfair text-5xl font-semibold text-cream mb-2">$47</p>
-                <p className="text-warm-gray text-sm mb-8">one-time purchase</p>
+                <h3 className="font-newsreader text-xl text-ink mb-4">Complete</h3>
+                <p className="font-newsreader text-5xl font-semibold text-ink mb-2">$47</p>
+                <p className="text-ink-muted text-sm mb-8">one-time purchase</p>
                 <ul className="space-y-3 text-left mb-8">
                   {[
                     "Everything in Essential",
@@ -223,14 +223,14 @@ export default function AIPromptsForPastorsPage() {
                     "Video walkthrough (45 min)",
                     "Lifetime updates",
                   ].map((item) => (
-                    <li key={item} className="text-cream/60 text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-gold before:font-bold">
+                    <li key={item} className="text-ink-muted text-sm pl-6 relative before:content-['✓'] before:absolute before:left-0 before:text-bronze before:font-bold">
                       {item}
                     </li>
                   ))}
                 </ul>
                 <a
                   href="https://mrjbooks.lemonsqueezy.com/checkout/buy/ec09c449-4786-43d9-bdf4-693e54b978a0?embed=1&enabled=1279381"
-                  className="lemonsqueezy-button block w-full text-center px-6 py-3 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
+                  className="lemonsqueezy-button block w-full text-center px-6 py-3 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.1em] uppercase transition-colors"
                 >
                   Get Complete
                 </a>
@@ -244,16 +244,16 @@ export default function AIPromptsForPastorsPage() {
       <FAQSection />
 
       {/* Guarantee */}
-      <section className="py-16 md:py-20 bg-dark-deeper text-center">
+      <section className="py-16 md:py-20 bg-paper-deep text-center">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-6">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-6">
               30-Day Money-Back Guarantee
             </h2>
-            <p className="text-cream/70 leading-relaxed mb-4">
+            <p className="text-ink-muted leading-relaxed mb-4">
               Try the prompts for 30 days. If they don&apos;t save you time and help your ministry, email me. I&apos;ll refund you. No questions, no hassle.
             </p>
-            <p className="text-cream/70 leading-relaxed">
+            <p className="text-ink-muted leading-relaxed">
               I&apos;m a pastor. I get it. This has to actually work, or it&apos;s just another thing taking up space.
             </p>
           </ScrollFade>
@@ -261,22 +261,22 @@ export default function AIPromptsForPastorsPage() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-16 md:py-20 bg-dark border-t border-dark-border">
+      <section className="py-16 md:py-20 bg-paper border-t border-line">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium mb-4">
               Ready to Get More Done in Less Time?
             </h2>
-            <p className="text-cream/70 mb-8">
+            <p className="text-ink-muted mb-8">
               50+ battle-tested prompts. Instant download. 30-day guarantee.
             </p>
             <a
               href="#pricing"
-              className="inline-block px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
+              className="inline-block px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
             >
               Get the Prompts
             </a>
-            <p className="text-warm-gray/50 text-sm mt-6">
+            <p className="text-ink-muted text-sm mt-6">
               Questions? Email mjunkans71@gmail.com
             </p>
           </ScrollFade>

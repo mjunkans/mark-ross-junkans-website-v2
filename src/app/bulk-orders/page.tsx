@@ -27,16 +27,16 @@ export default function BulkOrdersPage() {
   return (
     <>
       {/* Hero */}
-      <section className="py-20 md:py-28 bg-dark-deeper text-center">
+      <section className="py-20 md:py-28 bg-paper-deep text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-cream font-medium mb-4 leading-tight">
+            <h1 className="font-newsreader text-3xl sm:text-4xl md:text-5xl text-ink font-medium mb-4 leading-tight">
               Church &amp; Group Orders
             </h1>
-            <p className="font-playfair text-lg text-cream/50 italic mb-6">
+            <p className="font-newsreader text-lg text-ink-muted italic mb-6">
               Equip your congregation to navigate faith in an age of AI
             </p>
-            <p className="text-cream/70 leading-relaxed max-w-2xl mx-auto">
+            <p className="text-ink-muted leading-relaxed max-w-2xl mx-auto">
               Whether you&apos;re leading a small group study, launching a sermon series, or equipping your entire congregation, bulk orders make it easy and affordable to put this timely resource in everyone&apos;s hands.
             </p>
           </ScrollFade>
@@ -44,9 +44,9 @@ export default function BulkOrdersPage() {
       </section>
 
       {/* Book Preview */}
-      <section className="pt-2 pb-8 bg-dark-deeper flex justify-center">
+      <section className="pt-2 pb-8 bg-paper-deep flex justify-center">
         <ScrollFade>
-          <div className="relative w-[180px] h-[270px] shadow-2xl shadow-black/40">
+          <div className="relative w-[180px] h-[270px] shadow-2xl shadow-ink/20">
             <Image
               src="/images/Cover Return of Mystery Kindle New.jpg"
               alt="The Return of Mystery: Faith In An Age of Machines"
@@ -61,10 +61,10 @@ export default function BulkOrdersPage() {
       <div className="gold-line" />
 
       {/* Pricing Table */}
-      <section className="py-16 md:py-24 bg-dark">
+      <section className="py-16 md:py-24 bg-paper">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium text-center mb-12">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium text-center mb-12">
               Bulk Pricing
             </h2>
           </ScrollFade>
@@ -74,30 +74,30 @@ export default function BulkOrdersPage() {
               <table className="w-full border-collapse min-w-[500px]">
                 <thead>
                   <tr>
-                    <th className="p-4 text-left text-cream/60 text-xs font-semibold tracking-widest uppercase border-b border-dark-border" />
-                    <th className="p-4 text-center font-playfair text-cream text-lg font-medium border-b border-dark-border">
+                    <th className="p-4 text-left text-ink-muted text-xs font-semibold tracking-widest uppercase border-b border-line" />
+                    <th className="p-4 text-center font-newsreader text-ink text-lg font-medium border-b border-line">
                       Small Group
                     </th>
-                    <th className="p-4 text-center font-playfair text-cream text-lg font-medium border-b border-dark-border bg-dark-card">
+                    <th className="p-4 text-center font-newsreader text-ink text-lg font-medium border-b border-line bg-surface">
                       Leadership Team
                     </th>
-                    <th className="p-4 text-center font-playfair text-cream text-lg font-medium border-b border-dark-border">
+                    <th className="p-4 text-center font-newsreader text-ink text-lg font-medium border-b border-line">
                       Congregation
                     </th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="p-4 text-cream/70 text-sm font-medium border-b border-dark-border">Copies</td>
-                    <td className="p-4 text-center text-warm-gray text-sm border-b border-dark-border">10-24</td>
-                    <td className="p-4 text-center text-warm-gray text-sm border-b border-dark-border bg-dark-card">25-49</td>
-                    <td className="p-4 text-center text-warm-gray text-sm border-b border-dark-border">50+</td>
+                    <td className="p-4 text-ink-muted text-sm font-medium border-b border-line">Copies</td>
+                    <td className="p-4 text-center text-ink-muted text-sm border-b border-line">10-24</td>
+                    <td className="p-4 text-center text-ink-muted text-sm border-b border-line bg-surface">25-49</td>
+                    <td className="p-4 text-center text-ink-muted text-sm border-b border-line">50+</td>
                   </tr>
                   <tr>
-                    <td className="p-4 text-cream/70 text-sm font-medium border-b border-dark-border">Discount</td>
-                    <td className="p-4 text-center font-playfair text-2xl font-semibold text-cream border-b border-dark-border">20% off</td>
-                    <td className="p-4 text-center font-playfair text-2xl font-semibold text-cream border-b border-dark-border bg-dark-card">30% off</td>
-                    <td className="p-4 text-center font-playfair text-2xl font-semibold text-cream border-b border-dark-border">40% off</td>
+                    <td className="p-4 text-ink-muted text-sm font-medium border-b border-line">Discount</td>
+                    <td className="p-4 text-center font-newsreader text-2xl font-semibold text-ink border-b border-line">20% off</td>
+                    <td className="p-4 text-center font-newsreader text-2xl font-semibold text-ink border-b border-line bg-surface">30% off</td>
+                    <td className="p-4 text-center font-newsreader text-2xl font-semibold text-ink border-b border-line">40% off</td>
                   </tr>
                   {[
                     { label: "Free shipping", vals: [true, true, true] },
@@ -106,13 +106,13 @@ export default function BulkOrdersPage() {
                     { label: "Custom intro letter", vals: [false, false, true] },
                   ].map((row) => (
                     <tr key={row.label}>
-                      <td className="p-4 text-cream/70 text-sm font-medium border-b border-dark-border">{row.label}</td>
+                      <td className="p-4 text-ink-muted text-sm font-medium border-b border-line">{row.label}</td>
                       {row.vals.map((v, j) => (
-                        <td key={j} className={`p-4 text-center border-b border-dark-border ${j === 1 ? "bg-dark-card" : ""}`}>
+                        <td key={j} className={`p-4 text-center border-b border-line ${j === 1 ? "bg-surface" : ""}`}>
                           {v ? (
-                            <span className="text-gold font-bold">✓</span>
+                            <span className="text-bronze font-bold">✓</span>
                           ) : (
-                            <span className="text-warm-gray/30">-</span>
+                            <span className="text-ink-muted">-</span>
                           )}
                         </td>
                       ))}
@@ -125,7 +125,7 @@ export default function BulkOrdersPage() {
             <div className="text-center mt-10">
               <a
                 href="#order-form"
-                className="inline-block px-8 py-4 bg-gold hover:bg-gold-light text-dark-deeper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
+                className="inline-block px-8 py-4 bg-navy hover:bg-ink text-paper font-semibold text-xs tracking-[0.12em] uppercase transition-colors"
               >
                 Request a Quote
               </a>
@@ -135,20 +135,20 @@ export default function BulkOrdersPage() {
       </section>
 
       {/* Use Cases */}
-      <section className="py-16 md:py-24 bg-dark-deeper">
+      <section className="py-16 md:py-24 bg-paper-deep">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium text-center mb-12">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium text-center mb-12">
               Perfect For
             </h2>
           </ScrollFade>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {useCases.map((uc, i) => (
               <ScrollFade key={uc.title} delay={i * 75}>
-                <div className="text-center p-6 border border-dark-border hover:border-gold/30 transition-colors">
+                <div className="text-center p-6 border border-line hover:border-bronze/30 transition-colors">
                   <div className="text-3xl mb-4">{uc.icon}</div>
-                  <h3 className="font-playfair text-base text-cream font-medium mb-2">{uc.title}</h3>
-                  <p className="text-cream/60 text-sm leading-relaxed">{uc.desc}</p>
+                  <h3 className="font-newsreader text-base text-ink font-medium mb-2">{uc.title}</h3>
+                  <p className="text-ink-muted text-sm leading-relaxed">{uc.desc}</p>
                 </div>
               </ScrollFade>
             ))}
@@ -157,13 +157,13 @@ export default function BulkOrdersPage() {
       </section>
 
       {/* Order Form */}
-      <section id="order-form" className="py-16 md:py-24 bg-dark">
+      <section id="order-form" className="py-16 md:py-24 bg-paper">
         <div className="max-w-xl mx-auto px-4 sm:px-6">
           <ScrollFade>
-            <h2 className="font-playfair text-2xl md:text-3xl text-cream font-medium text-center mb-4">
+            <h2 className="font-newsreader text-2xl md:text-3xl text-ink font-medium text-center mb-4">
               Request a Quote
             </h2>
-            <p className="text-warm-gray text-center mb-10">
+            <p className="text-ink-muted text-center mb-10">
               Tell us about your needs and we&apos;ll get back to you within 2 business days with a custom quote.
             </p>
           </ScrollFade>
@@ -175,11 +175,11 @@ export default function BulkOrdersPage() {
       </section>
 
       {/* ISBN Note */}
-      <section className="py-12 bg-dark-deeper text-center border-t border-dark-border">
+      <section className="py-12 bg-paper-deep text-center border-t border-line">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="font-playfair text-cream/50 italic">
+          <p className="font-newsreader text-ink-muted italic">
             You can also order through your favorite bookstore or distributor using<br />
-            ISBN: <span className="text-cream font-semibold not-italic">978-8-2955-3249-8</span>
+            ISBN: <span className="text-ink font-semibold not-italic">978-8-2955-3249-8</span>
           </p>
         </div>
       </section>
