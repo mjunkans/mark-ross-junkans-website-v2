@@ -59,9 +59,9 @@ export const books: Book[] = [
   {
     title: "3 Verses a Day: Peace in the Storm",
     shortTitle: "3 Verses: Peace in the Storm",
-    hook: "A 30-day devotional for when life won't calm down.",
+    hook: "Storms come without warning. God meets you in them.",
     description:
-      "Storms don't wait until you're ready. This 30-day devotional follows the 3 Verses a Day pattern, one verse from the Old Testament, one from the Psalms, one from the Gospels, around a single theme: the peace God gives in the middle of the storm, not just after it has passed.",
+      "Storms come without warning, and God meets you in them. This 30-day devotional is for people who are anxious, worn down, grieving, or waiting on an answer that has not come. Each day takes about five minutes: a verse from the Psalms, one from the Old Testament, and one from the New Testament, then a short reflection, a prayer, and one simple step to carry into your day. It is honest about storms that do not lift, and it keeps returning to the God who stays with you in them.",
     coverImage: "/images/3-verses-peace-in-the-storm-cover.jpg",
     buyLink: "https://www.amazon.com/dp/B0HHKKY9YS",
   },

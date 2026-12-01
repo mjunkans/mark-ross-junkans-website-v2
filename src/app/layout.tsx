@@ -204,7 +204,7 @@ export default function RootLayout({
                   author: { "@id": "https://markrossjunkans.com/#person" },
                   url: "https://www.amazon.com/dp/B0HHKKY9YS",
                   image: "https://markrossjunkans.com/images/3-verses-peace-in-the-storm-cover.jpg",
-                  description: "A 30-day devotional on the peace God gives in the middle of the storm. Three verses a day: one from the Old Testament, one from the Psalms, one from the Gospels.",
+                  description: "A 30-day devotional for people who are anxious, worn down, grieving, or waiting on an answer that has not come. Three verses a day, from the Psalms, the Old Testament, and the New Testament, with a reflection, a prayer, and one simple step. The third volume in the 3 Verses a Day series.",
                   genre: ["Devotional", "Daily Devotional", "Christian Living"],
                   bookFormat: "https://schema.org/Paperback",
                 },
