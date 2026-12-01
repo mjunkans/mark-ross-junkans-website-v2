@@ -15,9 +15,9 @@ export const categoryDotColors: Record<string, string> = {
 };
 
 export function getCategoryBorderColor(category: string): string {
-  return categoryColors[category] || "border-l-gold";
+  return categoryColors[category] || "border-l-bronze";
 }
 
 export function getCategoryDotColor(category: string): string {
-  return categoryDotColors[category] || "bg-gold";
+  return categoryDotColors[category] || "bg-bronze";
 }
