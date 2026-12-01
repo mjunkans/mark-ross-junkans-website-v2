@@ -199,6 +199,17 @@ export default function RootLayout({
                 },
                 {
                   "@type": "Book",
+                  "@id": "https://markrossjunkans.com/#book-3verses-peace",
+                  name: "3 Verses a Day: Peace in the Storm",
+                  author: { "@id": "https://markrossjunkans.com/#person" },
+                  url: "https://www.amazon.com/dp/B0HHKKY9YS",
+                  image: "https://markrossjunkans.com/images/3-verses-peace-in-the-storm-cover.jpg",
+                  description: "A 30-day devotional on the peace God gives in the middle of the storm. Three verses a day: one from the Old Testament, one from the Psalms, one from the Gospels.",
+                  genre: ["Devotional", "Daily Devotional", "Christian Living"],
+                  bookFormat: "https://schema.org/Paperback",
+                },
+                {
+                  "@type": "Book",
                   "@id": "https://markrossjunkans.com/#book-ai-employee",
                   name: "Your AI Employee: How to Build a 24/7 Personal AI Assistant That Actually Does Things",
                   author: { "@id": "https://markrossjunkans.com/#person" },

@@ -57,6 +57,15 @@ export const books: Book[] = [
       "https://www.amazon.com/3-Verses-Day-Trust-God-ebook/dp/B0GC7X5CCM",
   },
   {
+    title: "3 Verses a Day: Peace in the Storm",
+    shortTitle: "3 Verses: Peace in the Storm",
+    hook: "A 30-day devotional for when life won't calm down.",
+    description:
+      "Storms don't wait until you're ready. This 30-day devotional follows the 3 Verses a Day pattern, one verse from the Old Testament, one from the Psalms, one from the Gospels, around a single theme: the peace God gives in the middle of the storm, not just after it has passed.",
+    coverImage: "/images/3-verses-peace-in-the-storm-cover.jpg",
+    buyLink: "https://www.amazon.com/dp/B0HHKKY9YS",
+  },
+  {
     title: "Your AI Employee",
     shortTitle: "Your AI Employee",
     hook: "Build a 24/7 AI assistant that actually does things.",

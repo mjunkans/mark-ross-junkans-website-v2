@@ -111,7 +111,7 @@ export default function HomePage() {
             </div>
           </ScrollFade>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-8 md:gap-6">
             {books.map((book, i) => (
               <ScrollFade key={book.title} delay={i * 100}>
                 <BookCard

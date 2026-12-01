@@ -295,6 +295,14 @@ export default function PodcastPage() {
               >
                 Volume 2: Trust in God →
               </a>
+              <a
+                href={podcastMeta.amazonVol3}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 border border-gold/40 text-gold hover:bg-gold/10 text-sm font-medium tracking-[0.05em] transition-colors"
+              >
+                Volume 3: Peace in the Storm →
+              </a>
             </div>
 
             <p className="text-cream/40 text-sm italic mt-8">
