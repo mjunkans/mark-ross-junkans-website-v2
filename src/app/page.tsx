@@ -251,7 +251,7 @@ export default function HomePage() {
       <section className="bg-paper-deep">
         <div className={`${container} py-16 md:py-24`}>
           <h2 className={`${sectionHeading} mb-10`}>More books and guides</h2>
-          <div className="grid gap-12 md:grid-cols-3">
+          <div className="grid gap-x-16 gap-y-12 md:grid-cols-2">
             {otherBooks.map((book) => (
               <a
                 key={book.title}

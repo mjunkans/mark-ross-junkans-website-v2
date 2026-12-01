@@ -411,6 +411,14 @@ export default async function EpisodePage({ params }: PageProps) {
               >
                 📖 Volume 2: Trust in God
               </a>
+              <a
+                href={podcastMeta.amazonVol3}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-bronze/10 border border-bronze/30 text-bronze hover:bg-bronze/20 text-xs font-semibold tracking-[0.08em] uppercase transition-colors"
+              >
+                📖 Volume 3: Peace in the Storm
+              </a>
             </div>
           </ScrollFade>
         </div>

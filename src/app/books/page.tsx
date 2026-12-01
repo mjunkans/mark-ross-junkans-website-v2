@@ -165,7 +165,7 @@ export default function BooksPage() {
               <div className="border border-line p-6">
                 <h3 className="font-newsreader text-lg text-bronze mb-3">What is the 3 Verses a Day devotional?</h3>
                 <p className="text-ink-muted leading-relaxed">
-                  The <em>3 Verses a Day</em> series is a daily devotional built on the historic lectionary tradition: one verse from the Old Testament, one from the Psalms, one from the Gospels. All three share the same theme. It&apos;s small enough to do every day and focused enough to actually stick. The first volume walks you through 30 days of themed readings. <em>Trust in God</em> focuses on what scripture says about trusting God when life doesn&apos;t make sense.
+                  The <em>3 Verses a Day</em> series is a daily devotional built on the historic lectionary tradition: one verse from the Old Testament, one from the Psalms, one from the Gospels. All three share the same theme. It&apos;s small enough to do every day and focused enough to actually stick. The first volume walks you through 30 days of themed readings. <em>Trust in God</em> focuses on what scripture says about trusting God when life doesn&apos;t make sense. <em>Peace in the Storm</em> is 30 days on the peace God gives in the middle of trouble.
                 </p>
               </div>
             </ScrollFade>
@@ -230,7 +230,7 @@ export default function BooksPage() {
                 name: "What is the 3 Verses a Day devotional?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "The 3 Verses a Day series is a daily devotional built on the historic lectionary tradition: one verse from the Old Testament, one from the Psalms, one from the Gospels. All three share the same theme. The first volume walks you through 30 days of themed readings. Trust in God focuses on trusting God when life doesn't make sense.",
+                  text: "The 3 Verses a Day series is a daily devotional built on the historic lectionary tradition: one verse from the Old Testament, one from the Psalms, one from the Gospels. All three share the same theme. The first volume walks you through 30 days of themed readings. Trust in God focuses on trusting God when life doesn't make sense. Peace in the Storm is 30 days on the peace God gives in the middle of trouble.",
                 },
               },
               {

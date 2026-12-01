@@ -30,6 +30,7 @@ export const podcastMeta = {
   subcategory: "Christianity",
   amazonVol1: "https://a.co/d/0YqMmQK",
   amazonVol2: "https://a.co/d/aUmkLXB",
+  amazonVol3: "https://www.amazon.com/dp/B0HHKKY9YS",
 };
 
 export const episodes: PodcastEpisode[] = [

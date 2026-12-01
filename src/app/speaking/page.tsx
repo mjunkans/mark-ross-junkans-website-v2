@@ -138,7 +138,7 @@ export default function SpeakingPage() {
                   </div>
                   <div>
                     <p className="text-bronze font-semibold mb-1">Author</p>
-                    <p className="text-ink-muted">4 books on faith, AI, and devotional life</p>
+                    <p className="text-ink-muted">5 books on faith, AI, and devotional life</p>
                   </div>
                   <div>
                     <p className="text-bronze font-semibold mb-1">Endurance</p>
